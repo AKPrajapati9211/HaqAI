@@ -1,0 +1,23 @@
+{
+  "examples": 432,
+  "valid_examples": 432,
+  "status_counts": {
+    "NOT_ELIGIBLE": 195,
+    "ELIGIBLE": 18,
+    "INSUFFICIENT_INFORMATION": 216,
+    "OUT_OF_SCOPE": 3
+  },
+  "language_counts": {
+    "english": 144,
+    "hindi": 144,
+    "hinglish": 144
+  },
+  "scheme_counts": {
+    "PM-UJJWALA": 198,
+    "PM-KISAN": 90,
+    "PM-VISHWAKARMA": 141,
+    "OUT_OF_SCOPE": 3
+  },
+  "sha256": "3c017f8c985d267d8ed50085f4fb711feb2a16de69f4eb5b7f52f281f118e5c3",
+  "errors": []
+}

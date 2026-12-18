@@ -1,0 +1,29 @@
+{
+  "train": {
+    "examples": 24,
+    "scenario_families": 8,
+    "status_counts": {
+      "NOT_ELIGIBLE": 9,
+      "ELIGIBLE": 3,
+      "INSUFFICIENT_INFORMATION": 9,
+      "OUT_OF_SCOPE": 3
+    },
+    "language_counts": {
+      "english": 8,
+      "hindi": 8,
+      "hinglish": 8
+    }
+  },
+  "validation": {
+    "examples": 6,
+    "scenario_families": 2,
+    "status_counts": {
+      "NOT_ELIGIBLE": 6
+    },
+    "language_counts": {
+      "english": 2,
+      "hindi": 2,
+      "hinglish": 2
+    }
+  }
+}

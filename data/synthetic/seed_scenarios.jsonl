@@ -1,0 +1,2 @@
+
+{"id":"U0001","scheme":"PM-UJJWALA","language":"hinglish","facts":{"is_woman":true,"age_18_or_above":true,"existing_household_lpg":null,"deprivation_criteria_met":null},"question":"Meri mummy 35 saal ki hain. Kya unko Ujjwala Yojana ka benefit mil sakta hai?","expected_status":"INSUFFICIENT_INFORMATION","missing_rules":["U03","U04"]}

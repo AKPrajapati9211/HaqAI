@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+.pytest_cache/
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+models/*
+*.safetensors
+*.gguf
+*.bin

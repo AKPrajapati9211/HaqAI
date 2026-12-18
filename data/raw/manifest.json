@@ -1,0 +1,23 @@
+[
+  {
+    "file": "pm_ujjwala.html",
+    "url": "https://pmuy.gov.in/ujjwala2.html",
+    "retrieved_at": "2026-12-18T15:33:26.679283+00:00",
+    "sha256": "b600bf485d54f9c3e2d31e1b6b3d7333de7ba8671b741a3630e9d161cfa7d451",
+    "size_bytes": 10285
+  },
+  {
+    "file": "pm_ujjwala_faq.html",
+    "url": "https://pmuy.gov.in/faq.html",
+    "retrieved_at": "2026-12-18T15:33:28.420054+00:00",
+    "sha256": "9306514438d2c607275b402053010242f9cd8b51cbba7186c9e2f3852e7e18b9",
+    "size_bytes": 71987
+  },
+  {
+    "file": "pm_vishwakarma_overview.html",
+    "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=159998&lang=8&reg=20",
+    "retrieved_at": "2026-12-18T15:33:31.699400+00:00",
+    "sha256": "1c88f70f3d4c531abbc7724e72ebaf5a9a608b978167b00f920c515ef0f3c349",
+    "size_bytes": 222272
+  }
+]

@@ -1,0 +1,1194 @@
+{
+  "PM-KISAN": {
+    "K01": {
+      "status": "REVIEW_REQUIRED",
+      "candidate_matches": 20,
+      "evidence": [
+        {
+          "document": "pm_kisan.txt",
+          "keyword": "cultivable land",
+          "character_offset": 493,
+          "excerpt": "MERS’ WELFARE \nDEPARTMENT OF AGRICULTURE, COOPERATION & FARMERS’ WELFARE  \n(DAC&FW)   \n\n[PAGE 2]\n2 \n \nPRADHAN MANTRI KISAN SAMMAN NIDHI (PM-KISAN) SCHEME \n \nOPERATIONAL GUIDELINES \n \n \n \n1. Scheme  \n \nWith a view to provide income support to all landholding farmers’ families in the country, \nhaving cultivable land, the Central Government has implemented a Central Sector \nScheme, namely, “Pradhan Mantri Kisan Samman Nidhi (PM-KISAN)”.  \n \n2. Objective and Benefits \n \nThe scheme aims to supplement the financial needs of all landholding farmers’ families \nin procuring various inputs to ensure proper crop health and appropriate yields, \ncommensurate with the anticipated farm income as well as for domestic need"
+        },
+        {
+          "document": "pm_kisan.txt",
+          "keyword": "cultivable land",
+          "character_offset": 1279,
+          "excerpt": "Central Government \nonline directly into the bank accounts of the eligible farmers under Direct Benefit \nTransfer mode, subject to certain exclusions. \n \n3. Definition of farmer’s family \n A landholder farmer’s family is defined as “a family comprising of husband, wife \nand minor children who owns cultivable land as per land records of the concerned \nState/UT”.  The existing land-ownership system will be used for identification of \nbeneficiaries for calculation of benefit.     \n \n4 Exclusions \n \n4.1 The following categories of beneficiaries of higher economic status shall not be \neligible for benefit under the scheme: \n \n(a) All Institutional Land holders; and \n \n(b) Farmer families in which one or more o"
+        },
+        {
+          "document": "pm_kisan.txt",
+          "keyword": "cultivable land",
+          "character_offset": 4128,
+          "excerpt": "is regard. \n \n5.2 The cut-off date for determination of eligibility of beneficiaries under the scheme \nshall be 01.02.2019 and no changes thereafter shall be considered for eligibility of \nbenefit under the scheme for next 5 years. However, this date is not applicable when \ntransfer of ownership of cultivable land takes place on account of succession due to \ndeath. \n \n5.3 Benefit will be allowed in those cases where transfer of ownership of cultivable \nland takes place on account of succession due to death of the landowner. However, \nthose eligible farmers whose names have been entered in the land record after \n01.12.2018 till 01.02.2019 shall be eligible for the benefits from the date of entry of land \nri"
+        },
+        {
+          "document": "pm_kisan.txt",
+          "keyword": "cultivable land",
+          "character_offset": 4615,
+          "excerpt": "succession due to death of the landowner. However, \nthose eligible farmers whose names have been entered in the land record after \n01.12.2018 till 01.02.2019 shall be eligible for the benefits from the date of entry of land \nrights in the land records. In such cases where, transfer of ownership of cultivable land \nhas happened due to any reason which could be purchase, succession, will, gift, etc., \nbetween 01.12.2018 and 31.01.2019, the installment pertaining to the 4-monthly period \n/ trimester December, 2018 - March, 2019 during the financial year (2018-19) shall be \nproportionate amount from date of transfer till 31.03.2019 with respect to the 4 months \nperiod. \n \n5.3.1 In cases where the land records"
+        },
+        {
+          "document": "pm_kisan.txt",
+          "keyword": "cultivable land",
+          "character_offset": 6160,
+          "excerpt": "ere could be change in ownership due to the \nfollowing reasons:- \n \ni) Transfer of ownership due to inheritance resulting out of death of the land \nowner.  In such cases the family of the successors would be entitled to the \nbenefits, if otherwise eligible as per scheme guidelines. \nii) In cases of cultivable land transferred to other persons through Sale Deed, \nPartition Deed, Gift Deed, etc., the transferee will not be eligible under the \nScheme as he / she was not the land owner as on 01.02.2019.  However, \nin such cases even the transferor of the land will become ineligible if the \nfamily of the transferor does not have any cultivable land subsequent to \nsuch a transfer. \n \n5.3.4 The State Governments"
+        },
+        {
+          "document": "pm_kisan.txt",
+          "keyword": "cultivable land",
+          "character_offset": 6496,
+          "excerpt": "persons through Sale Deed, \nPartition Deed, Gift Deed, etc., the transferee will not be eligible under the \nScheme as he / she was not the land owner as on 01.02.2019.  However, \nin such cases even the transferor of the land will become ineligible if the \nfamily of the transferor does not have any cultivable land subsequent to \nsuch a transfer. \n \n5.3.4 The State Governments have to put in place the administrative mechanism \nbased on their existing land revenue administrative regime to take care of formulations.  \nThere should be clear cut responsibility entrusted to the officials responsible for \nundertaking mutation of land records. \n \ni) In case of correction of land record for recording land ownership"
+        },
+        {
+          "document": "pm_kisan.txt",
+          "keyword": "cultivable land",
+          "character_offset": 7569,
+          "excerpt": "lity of the family under PM-KISAN -  If the family is no longer eligible, \nthen the same have to be updated in the PM-KISAN portal so that the \nbenefits can be discontinued subsequently.  In case of family of the \ndeceased land owner is still eligible (where spouse or the minor children \nare having cultivable land and eligible as per guidelines), the details of the \nnew beneficiary alongwith other details with the fresh self-declarations \nhave to be provided to the concerned authorities for inclusion / \nmodifications so that the benefit to the survivors of the family can \ncontinue. \niii) Subsequent to inheritance if the families of the inheritors also become \nfreshly eligible under PM-Kisan then all the de"
+        },
+        {
+          "document": "pm_kisan.txt",
+          "keyword": "cultivable land",
+          "character_offset": 8209,
+          "excerpt": "the inheritors also become \nfreshly eligible under PM-Kisan then all the details of the freshly eligible \nfamilies have to be incorporated in the database so that benefits start \naccruing to such families from the date when inheritance became \noperational. \n\n[PAGE 5]\n5 \n \niv) In case of transfer of cultivable land for reasons other than death after \n01.02.2019, the officials have to reassess the eligibility of the transferor \nand decide whether the benefits have to be stopped or not and intimate \nthe authorities so that the PM-KISAN portal can be updated.  Transferees \nare not entitled for any benefits under PM-KISAN in such cases. \n \n5.4 The beneficiaries, whose names are uploaded on PM-Kisan Portal by th"
+        },
+        {
+          "document": "pm_kisan.txt",
+          "keyword": "cultivable land",
+          "character_offset": 10164,
+          "excerpt": "nticated by the concerned sub-divisional officers. \nAll the exclusions under the Operational Guidelines will be applicable.” \n \n5.5.2 For identification of bona fide beneficiary under PM-Kisan Scheme in Nagaland, \nthe following procedure was approved by the Committee: \n1) In case of community owned cultivable land in the state of Nagaland which is \nunder permanent cultivation, for identification of beneficiaries under PM-KISAN, \nthe certificate issued by the village council/authority/village chieftan  regarding \nland holding, duly verified by the administrative head of the circle/sub-division \nand countersigned by the Deputy Commissioner of the District shall suffice \nsubject to  the exclusions under the o"
+        },
+        {
+          "document": "pm_kisan.txt",
+          "keyword": "cultivable land",
+          "character_offset": 10619,
+          "excerpt": "by the village council/authority/village chieftan  regarding \nland holding, duly verified by the administrative head of the circle/sub-division \nand countersigned by the Deputy Commissioner of the District shall suffice \nsubject to  the exclusions under the operational guidelines.   \n2) In case of cultivable land in the State of Nagaland which is categorised as Jhum \nland as per definition under Section–2(7) of the Nagaland Jhum Land Act, 1970  \nand which is owned by the community/clan/village council/village chieftan, the \nidentification of beneficiaries under PM-Kisan scheme, shall be on the basis of \ncertification of land holding by the village council/chief/head of the village, duly \nverified by the a"
+        },
+        {
+          "document": "pm_kisan_faq.txt",
+          "keyword": "cultivable land",
+          "character_offset": 1293,
+          "excerpt": "f their\nlandholdings\nThe PM-Kisan Scheme was launched by the Hon'ble Prime Minister on 24th February,\n2019\n5. From which date the Scheme has come into effect?\nThe scheme takes effect from 01 .12.2018\n6. Who are eligible to get benefits under the Scheme?\nAll landholding farmers' families, which have cultivable landholding in their names are\neligible to get benefit under the scheme\n7. Who are not eligible to get benefits under the Scheme? (What are the\nExclusion Criteria under the Scheme?)\nUnder the PM-KISAN scheme, all landholding farmers' famities shall be provided the\nfinancial benefit of Rs.60001 per annum per family payable in three equal installments\nof Rs.20001 each, every four months.\n3. What are the"
+        },
+        {
+          "document": "pm_kisan_faq.txt",
+          "keyword": "cultivable land",
+          "character_offset": 3554,
+          "excerpt": ". The period of 1't installment under the scheme\nis from 01 .12 2O18 to 31 03 2019, that of 2nd installment from 01 04.2019 to\n31 07 .2019,3'd installment from 01 08.2019 to 30 11 2019, and so on\n9. Whether an employee of the Central/State Government / PSU / Autonomous\nOrganization, etc., who holds cultivable land in his/her own name in villages, is\neligible to get the benefit under the scheme?\nNo. All serving or retired officers and employees of central / state Government\nlVlinistries / Offices / Departments and their field units, Central or State PSEs and\nAttached offices / Autonomous lnstitutions under Government as well as regular\nemployees of the Local Bodies are not eligible to get benefit under the"
+        },
+        {
+          "document": "pm_kisan_faq.txt",
+          "keyword": "cultivable land",
+          "character_offset": 5220,
+          "excerpt": "s under the scheme is\n01 .02.2019 and no changes thereafter shall be considered for eligibility of benefit\nunder the scheme for next 5 years, except transfer of land on succession in case of\ndeath of landholder.\n13. Whether the scheme benefits will be allowed in cases where transfer of\nownership of cultivable land takes place after the cut-off date of 01.02.2019 on\naccount of succession due to death of the landowner?\nYes. The Scheme benefits will be allowed in all such cases where transfer of\nownership of cultivable land has taken place after the cut-off date of 01.02.20'19 on\naccount of succession due to death of the landowner.\n15. ls an income tax payee farmer or his / her spouse eligible to get benefit"
+        },
+        {
+          "document": "pm_kisan_faq.txt",
+          "keyword": "cultivable land",
+          "character_offset": 5431,
+          "excerpt": "13. Whether the scheme benefits will be allowed in cases where transfer of\nownership of cultivable land takes place after the cut-off date of 01.02.2019 on\naccount of succession due to death of the landowner?\nYes. The Scheme benefits will be allowed in all such cases where transfer of\nownership of cultivable land has taken place after the cut-off date of 01.02.20'19 on\naccount of succession due to death of the landowner.\n15. ls an income tax payee farmer or his / her spouse eligible to get benefit\nunder the scheme?\n14. Whether transfer of ownership occurred between 01.12.2018 and 31.01.2019\nare eligible for consideration?\nln cases where transfer of ownership of cultivabie land has happened between\n01 .12."
+        },
+        {
+          "document": "pm_kisan_faq.txt",
+          "keyword": "cultivable land",
+          "character_offset": 6481,
+          "excerpt": "member of the famil is income tax a ee in last assessment ear, then the\n\n[PAGE 4]\nfamily is not eligible for benefit under the scheme\n16. What is the definition of 'family' under the Scheme?\nA landholder farmer's family is defined as \"a family comprising of husband, wife and\nminor children who own cultivable land as per the land records of the concerned\nState/UT\". The existing land-ownership system will be used for identification of\nbeneficiaries for calculation of benefit.\n17. ls any person / farmer who is not having land holding in his / her own name,\nbut is cultivating land owned by his / her father / forefathers is eligible to get\nbenefit under the Scheme?\nNo. The land must be in his / her own name. l"
+        },
+        {
+          "document": "pm_kisan_faq.txt",
+          "keyword": "cultivable land",
+          "character_offset": 13841,
+          "excerpt": "on the eligibility criteria in batches/ph rases. The benefits will be\nreleased on regular basis based on the approved list provided by the States/UTs.\n29. Whether farmers in villages situated in urban areas are eligible for the benefit\nof the Scheme?\nThere is no distinction between urban and rural cultivable land under the scheme. Both\nare covered under the scheme, provided that land situated in urban areas is under\nactual cultivation.\n30. Whether micro land holdings are admissible for availing the benefit of the\nScheme?\nMicro land holdings, which are not cultivable, are excluded from the benefit under the\nscheme.\n31. What is the prescribed mechanism for validation of information / declaration\nfurnished b"
+        },
+        {
+          "document": "pm_kisan_faq.txt",
+          "keyword": "landholding",
+          "character_offset": 246,
+          "excerpt": "[PAGE 1]\nPRADHAN MANTRI KISAN SAMMAN NIDHI (PM.KISAN)\nFrequentl v Asked Questions (FAQs)\n1. What is Pradhan Mantri Kisan Samman Nidhi ?\nPradhan Mantri Kisan Samman Nidhi (PIV-KISAN) is a new Central Sector Scheme to\nprovide income support to all landholding farmers' families in the country to\nsupplement their financial needs for procuring various inputs related to agriculture and\nallied activities as well as domestic needs. Under the Scheme, the entire financial\nliability towards transfer of benefit to targeted beneficiaries will be borne by\nGovernment of Ind ia.\n2. Whether the benefits of the scheme are admissible to only Small & Marginal\nFarmers'"
+        },
+        {
+          "document": "pm_kisan_faq.txt",
+          "keyword": "landholding",
+          "character_offset": 854,
+          "excerpt": "ment of Ind ia.\n2. Whether the benefits of the scheme are admissible to only Small & Marginal\nFarmers' (SMF) families?\nNo. ln the beginning when the PtV-Kisan Scheme was launched on 24i\\ February,\n2019, its benefits were admissible only to Small & I/larginal Farmers' (SI\\4F) families,\nwith combined landholding upto 2 hectare. The Scheme was later on revised w.e.f.\n1 .6.2019 and extended to all farmer families irrespective of the srze of their\nlandholdings\nThe PM-Kisan Scheme was launched by the Hon'ble Prime Minister on 24th February,\n2019\n5. From which date the Scheme has come into effect?\nThe scheme takes effect from 01 .12.2018\n6. Who are eligible to get benefits under the Scheme?\nAll landholding fa"
+        },
+        {
+          "document": "pm_kisan_faq.txt",
+          "keyword": "landholding",
+          "character_offset": 1001,
+          "excerpt": "e PtV-Kisan Scheme was launched on 24i\\ February,\n2019, its benefits were admissible only to Small & I/larginal Farmers' (SI\\4F) families,\nwith combined landholding upto 2 hectare. The Scheme was later on revised w.e.f.\n1 .6.2019 and extended to all farmer families irrespective of the srze of their\nlandholdings\nThe PM-Kisan Scheme was launched by the Hon'ble Prime Minister on 24th February,\n2019\n5. From which date the Scheme has come into effect?\nThe scheme takes effect from 01 .12.2018\n6. Who are eligible to get benefits under the Scheme?\nAll landholding farmers' families, which have cultivable landholding in their names are\neligible to get benefit under the scheme\n7. Who are not eligible to get benef"
+        },
+        {
+          "document": "pm_kisan_faq.txt",
+          "keyword": "landholding",
+          "character_offset": 1251,
+          "excerpt": "farmer families irrespective of the srze of their\nlandholdings\nThe PM-Kisan Scheme was launched by the Hon'ble Prime Minister on 24th February,\n2019\n5. From which date the Scheme has come into effect?\nThe scheme takes effect from 01 .12.2018\n6. Who are eligible to get benefits under the Scheme?\nAll landholding farmers' families, which have cultivable landholding in their names are\neligible to get benefit under the scheme\n7. Who are not eligible to get benefits under the Scheme? (What are the\nExclusion Criteria under the Scheme?)\nUnder the PM-KISAN scheme, all landholding farmers' famities shall be provided the\nfinancial benefit of Rs.60001 per annum per family payable in three equal installments\nof Rs."
+        }
+      ]
+    },
+    "K02": {
+      "status": "REVIEW_REQUIRED",
+      "candidate_matches": 0,
+      "evidence": []
+    },
+    "K03": {
+      "status": "REVIEW_REQUIRED",
+      "candidate_matches": 3,
+      "evidence": [
+        {
+          "document": "pm_kisan.txt",
+          "keyword": "constitutional posts",
+          "character_offset": 1778,
+          "excerpt": "4.1 The following categories of beneficiaries of higher economic status shall not be \neligible for benefit under the scheme: \n \n(a) All Institutional Land holders; and \n \n(b) Farmer families in which one or more of its members belong to following \ncategories : \n \ni) Former and present holders of constitutional posts \n \nii) Former and present Ministers / State Ministers and former / present  Members of \nLok Sabha / Rajya Sabha / State Legislative Assemblies / State Legislative \nCouncils, former and present Mayors of Municipal Corporations, former and \npresent Chairpersons of District Panchayats.  \n \niii) All serving or retired officers and employees of Central / State Government \nMinistries / Offices / Depart"
+        },
+        {
+          "document": "pm_kisan_faq.txt",
+          "keyword": "constitutional posts",
+          "character_offset": 2028,
+          "excerpt": "eme?\nThe followin cate o of farmers are not eli ible to et the benefits of the PM-Kisan\n4. When was the scheme launched?\n\n[PAGE 2]\nScheme\n(a) All lnstitutional Land holders; and\n(b) Farmer families in which one or more of its members belong to following\ncategories:-\ni. Former and present holders of constitutional posts\nii. Former and present ltlinisters/ State Ministers and former/present\nMembers of Lok sabha/ Rajya sabha/ state Legislative Assemblies/ State\nLegislative councils, former and present tt/ayors of Municipal corporations,\nformer and present Chairpersons of District Panchayats.\niii. All serving or retired officers and employees of Central/ State\nGovernment tvliniitries /Offices/Departments and its fi"
+        },
+        {
+          "document": "pm_kisan_notice.txt",
+          "keyword": "constitutional posts",
+          "character_offset": 5185,
+          "excerpt": "tegories for the scheme.\nScheme Exclusion\nThe following categories of beneificiaries of higher economic status shall not be elligible for benefit under the scheme.\nAll Institutional Land holders.\nFarmer families which belong to one or more of the following categories:.\nFormer and present holders of constitutional posts\nFormer and present Ministers/ State Ministers and former/present Members of LokSabha/ RajyaSabha/ State Legislative Assemblies/ State Legislative Councils,former and present Mayors of Municipal Corporations, former and present Chairpersons of District Panchayats.\nAll serving or retired officers and employees of Central/ State Government Ministries /Offices/Departments and its field units Central"
+        }
+      ]
+    },
+    "K04": {
+      "status": "REVIEW_REQUIRED",
+      "candidate_matches": 8,
+      "evidence": [
+        {
+          "document": "pm_kisan.txt",
+          "keyword": "group d",
+          "character_offset": 2579,
+          "excerpt": "mous Institutions under Government as well as regular \n\n[PAGE 3]\n3 \n \nemployees of the Local Bodies (Excluding Multi Tasking Staff / Class IV / Group \nD employees) \n \niv) All superannuated / retired pensioners whose monthly pension is Rs.10,000/- or \nmore (Excluding Multi Tasking Staff / Class IV / Group D employees) \n \nv) All Persons who paid Income Tax in last assessment year. \n \nvi) Professionals like Doctors, Engineers, Lawyers, Chartered Accountants, and \nArchitects registered with Professional bodies and carrying out profession by \nundertaking practices.  \n(c) In case of new beneficiaries being uploaded on the PM-KISAN Portal, all land \nholding farmers’ families who are Non-resident Indians ("
+        },
+        {
+          "document": "pm_kisan.txt",
+          "keyword": "class iv",
+          "character_offset": 2412,
+          "excerpt": "ed officers and employees of Central / State Government \nMinistries / Offices / Departments and their field units, Central or State PSEs and \nAttached offices / Autonomous Institutions under Government as well as regular \n\n[PAGE 3]\n3 \n \nemployees of the Local Bodies (Excluding Multi Tasking Staff / Class IV / Group \nD employees) \n \niv) All superannuated / retired pensioners whose monthly pension is Rs.10,000/- or \nmore (Excluding Multi Tasking Staff / Class IV / Group D employees) \n \nv) All Persons who paid Income Tax in last assessment year. \n \nvi) Professionals like Doctors, Engineers, Lawyers, Chartered Accountants, and \nArchitects registered with Professional bodies and carrying out profession b"
+        },
+        {
+          "document": "pm_kisan.txt",
+          "keyword": "class iv",
+          "character_offset": 2568,
+          "excerpt": "es / Autonomous Institutions under Government as well as regular \n\n[PAGE 3]\n3 \n \nemployees of the Local Bodies (Excluding Multi Tasking Staff / Class IV / Group \nD employees) \n \niv) All superannuated / retired pensioners whose monthly pension is Rs.10,000/- or \nmore (Excluding Multi Tasking Staff / Class IV / Group D employees) \n \nv) All Persons who paid Income Tax in last assessment year. \n \nvi) Professionals like Doctors, Engineers, Lawyers, Chartered Accountants, and \nArchitects registered with Professional bodies and carrying out profession by \nundertaking practices.  \n(c) In case of new beneficiaries being uploaded on the PM-KISAN Portal, all land \nholding farmers’ families who are Non-resident"
+        },
+        {
+          "document": "pm_kisan_faq.txt",
+          "keyword": "group d",
+          "character_offset": 2634,
+          "excerpt": "erving or retired officers and employees of Central/ State\nGovernment tvliniitries /Offices/Departments and its field units Central or State\nPSEs and Attached offices /Autonomous lnstitutions under Government as\nwell as regular employees of the Local Bodies (Excluding Multi Tasking staff /\nClass lV/Group D employees)\niv. All su pe ran n uated/retired pensioners\nRs.10,000/-or more(Excluding Ir/ulti Tasking\nem ployees)\nAll Persons who paid lncome Tax in last assessment year\nvi. Professionals like Doctors, Engineers' Lawyers, Chartered\nAccountants, and Architects registered with Professional bodies and carrying\nout profession by undertaking practices.\n8. How many times the benefit will be given in a y"
+        },
+        {
+          "document": "pm_kisan_notice.txt",
+          "keyword": "group d",
+          "character_offset": 5772,
+          "excerpt": "l serving or retired officers and employees of Central/ State Government Ministries /Offices/Departments and its field units Central or State PSEs and Attached offices /Autonomous Institutions under Government as well as regular employees of the Local Bodies\n(Excluding Multi Tasking Staff /Class IV/Group D employees)\nAll superannuated/retired pensioners whose monthly pension is Rs.10,000/-or more\n(Excluding Multi Tasking Staff / Class IV/Group D employees) of above category\nAll Persons who paid Income Tax in last assessment year\nProfessionals like Doctors, Engineers, Lawyers, Chartered Accountants, and Architects registered with Professional bodies and carrying out profession by undertaking practic"
+        },
+        {
+          "document": "pm_kisan_notice.txt",
+          "keyword": "group d",
+          "character_offset": 5914,
+          "excerpt": "PSEs and Attached offices /Autonomous Institutions under Government as well as regular employees of the Local Bodies\n(Excluding Multi Tasking Staff /Class IV/Group D employees)\nAll superannuated/retired pensioners whose monthly pension is Rs.10,000/-or more\n(Excluding Multi Tasking Staff / Class IV/Group D employees) of above category\nAll Persons who paid Income Tax in last assessment year\nProfessionals like Doctors, Engineers, Lawyers, Chartered Accountants, and Architects registered with Professional bodies and carrying out profession by undertaking practices.\nBharati"
+        },
+        {
+          "document": "pm_kisan_notice.txt",
+          "keyword": "class iv",
+          "character_offset": 5763,
+          "excerpt": "ayats.\nAll serving or retired officers and employees of Central/ State Government Ministries /Offices/Departments and its field units Central or State PSEs and Attached offices /Autonomous Institutions under Government as well as regular employees of the Local Bodies\n(Excluding Multi Tasking Staff /Class IV/Group D employees)\nAll superannuated/retired pensioners whose monthly pension is Rs.10,000/-or more\n(Excluding Multi Tasking Staff / Class IV/Group D employees) of above category\nAll Persons who paid Income Tax in last assessment year\nProfessionals like Doctors, Engineers, Lawyers, Chartered Accountants, and Architects registered with Professional bodies and carrying out profession by undertaking"
+        },
+        {
+          "document": "pm_kisan_notice.txt",
+          "keyword": "class iv",
+          "character_offset": 5905,
+          "excerpt": "or State PSEs and Attached offices /Autonomous Institutions under Government as well as regular employees of the Local Bodies\n(Excluding Multi Tasking Staff /Class IV/Group D employees)\nAll superannuated/retired pensioners whose monthly pension is Rs.10,000/-or more\n(Excluding Multi Tasking Staff / Class IV/Group D employees) of above category\nAll Persons who paid Income Tax in last assessment year\nProfessionals like Doctors, Engineers, Lawyers, Chartered Accountants, and Architects registered with Professional bodies and carrying out profession by undertaking practices.\nBharati"
+        }
+      ]
+    },
+    "K05": {
+      "status": "REVIEW_REQUIRED",
+      "candidate_matches": 14,
+      "evidence": [
+        {
+          "document": "pm_kisan.txt",
+          "keyword": "pension",
+          "character_offset": 2478,
+          "excerpt": "s / Offices / Departments and their field units, Central or State PSEs and \nAttached offices / Autonomous Institutions under Government as well as regular \n\n[PAGE 3]\n3 \n \nemployees of the Local Bodies (Excluding Multi Tasking Staff / Class IV / Group \nD employees) \n \niv) All superannuated / retired pensioners whose monthly pension is Rs.10,000/- or \nmore (Excluding Multi Tasking Staff / Class IV / Group D employees) \n \nv) All Persons who paid Income Tax in last assessment year. \n \nvi) Professionals like Doctors, Engineers, Lawyers, Chartered Accountants, and \nArchitects registered with Professional bodies and carrying out profession by \nundertaking practices.  \n(c) In case of new beneficiaries bein"
+        },
+        {
+          "document": "pm_kisan.txt",
+          "keyword": "pension",
+          "character_offset": 2503,
+          "excerpt": "and their field units, Central or State PSEs and \nAttached offices / Autonomous Institutions under Government as well as regular \n\n[PAGE 3]\n3 \n \nemployees of the Local Bodies (Excluding Multi Tasking Staff / Class IV / Group \nD employees) \n \niv) All superannuated / retired pensioners whose monthly pension is Rs.10,000/- or \nmore (Excluding Multi Tasking Staff / Class IV / Group D employees) \n \nv) All Persons who paid Income Tax in last assessment year. \n \nvi) Professionals like Doctors, Engineers, Lawyers, Chartered Accountants, and \nArchitects registered with Professional bodies and carrying out profession by \nundertaking practices.  \n(c) In case of new beneficiaries being uploaded on the PM-KISA"
+        },
+        {
+          "document": "pm_kisan.txt",
+          "keyword": "retired",
+          "character_offset": 2107,
+          "excerpt": "ormer and present Ministers / State Ministers and former / present  Members of \nLok Sabha / Rajya Sabha / State Legislative Assemblies / State Legislative \nCouncils, former and present Mayors of Municipal Corporations, former and \npresent Chairpersons of District Panchayats.  \n \niii) All serving or retired officers and employees of Central / State Government \nMinistries / Offices / Departments and their field units, Central or State PSEs and \nAttached offices / Autonomous Institutions under Government as well as regular \n\n[PAGE 3]\n3 \n \nemployees of the Local Bodies (Excluding Multi Tasking Staff / Class IV / Group \nD employees) \n \niv) All superannuated / retired pensioners whose monthly pension is"
+        },
+        {
+          "document": "pm_kisan.txt",
+          "keyword": "retired",
+          "character_offset": 2470,
+          "excerpt": "inistries / Offices / Departments and their field units, Central or State PSEs and \nAttached offices / Autonomous Institutions under Government as well as regular \n\n[PAGE 3]\n3 \n \nemployees of the Local Bodies (Excluding Multi Tasking Staff / Class IV / Group \nD employees) \n \niv) All superannuated / retired pensioners whose monthly pension is Rs.10,000/- or \nmore (Excluding Multi Tasking Staff / Class IV / Group D employees) \n \nv) All Persons who paid Income Tax in last assessment year. \n \nvi) Professionals like Doctors, Engineers, Lawyers, Chartered Accountants, and \nArchitects registered with Professional bodies and carrying out profession by \nundertaking practices.  \n(c) In case of new beneficiar"
+        },
+        {
+          "document": "pm_kisan_faq.txt",
+          "keyword": "pension",
+          "character_offset": 2687,
+          "excerpt": "State\nGovernment tvliniitries /Offices/Departments and its field units Central or State\nPSEs and Attached offices /Autonomous lnstitutions under Government as\nwell as regular employees of the Local Bodies (Excluding Multi Tasking staff /\nClass lV/Group D employees)\niv. All su pe ran n uated/retired pensioners\nRs.10,000/-or more(Excluding Ir/ulti Tasking\nem ployees)\nAll Persons who paid lncome Tax in last assessment year\nvi. Professionals like Doctors, Engineers' Lawyers, Chartered\nAccountants, and Architects registered with Professional bodies and carrying\nout profession by undertaking practices.\n8. How many times the benefit will be given in a year?\nUnder the Plv-KlsAN scheme, all landholding farm"
+        },
+        {
+          "document": "pm_kisan_faq.txt",
+          "keyword": "pension",
+          "character_offset": 3990,
+          "excerpt": "d employees of central / state Government\nlVlinistries / Offices / Departments and their field units, Central or State PSEs and\nAttached offices / Autonomous lnstitutions under Government as well as regular\nemployees of the Local Bodies are not eligible to get benefit under the scheme\nwhose monthly Pension\nStaff / Class lV/GrouP\nIS\nD\nHowever servrn or retired tvlu lti Taskin Staff I\\NTS / Class lV / Grou Dem lo S\n\n[PAGE 3]\nare eligible to get benefit under the Scheme, provided their families are otherwise\neligible and not covered under other exclusion criteria.\n10. Will any individual or farmer family owning more than 2 hectare of cultivable\nland get any benefit under the scheme?\nYes. The ambit of"
+        },
+        {
+          "document": "pm_kisan_faq.txt",
+          "keyword": "retired",
+          "character_offset": 2344,
+          "excerpt": "osts\nii. Former and present ltlinisters/ State Ministers and former/present\nMembers of Lok sabha/ Rajya sabha/ state Legislative Assemblies/ State\nLegislative councils, former and present tt/ayors of Municipal corporations,\nformer and present Chairpersons of District Panchayats.\niii. All serving or retired officers and employees of Central/ State\nGovernment tvliniitries /Offices/Departments and its field units Central or State\nPSEs and Attached offices /Autonomous lnstitutions under Government as\nwell as regular employees of the Local Bodies (Excluding Multi Tasking staff /\nClass lV/Group D employees)\niv. All su pe ran n uated/retired pensioners\nRs.10,000/-or more(Excluding Ir/ulti Tasking\nem ploye"
+        },
+        {
+          "document": "pm_kisan_faq.txt",
+          "keyword": "retired",
+          "character_offset": 2679,
+          "excerpt": "entral/ State\nGovernment tvliniitries /Offices/Departments and its field units Central or State\nPSEs and Attached offices /Autonomous lnstitutions under Government as\nwell as regular employees of the Local Bodies (Excluding Multi Tasking staff /\nClass lV/Group D employees)\niv. All su pe ran n uated/retired pensioners\nRs.10,000/-or more(Excluding Ir/ulti Tasking\nem ployees)\nAll Persons who paid lncome Tax in last assessment year\nvi. Professionals like Doctors, Engineers' Lawyers, Chartered\nAccountants, and Architects registered with Professional bodies and carrying\nout profession by undertaking practices.\n8. How many times the benefit will be given in a year?\nUnder the Plv-KlsAN scheme, all landhold"
+        },
+        {
+          "document": "pm_kisan_faq.txt",
+          "keyword": "retired",
+          "character_offset": 3671,
+          "excerpt": "4.2019 to\n31 07 .2019,3'd installment from 01 08.2019 to 30 11 2019, and so on\n9. Whether an employee of the Central/State Government / PSU / Autonomous\nOrganization, etc., who holds cultivable land in his/her own name in villages, is\neligible to get the benefit under the scheme?\nNo. All serving or retired officers and employees of central / state Government\nlVlinistries / Offices / Departments and their field units, Central or State PSEs and\nAttached offices / Autonomous lnstitutions under Government as well as regular\nemployees of the Local Bodies are not eligible to get benefit under the scheme\nwhose monthly Pension\nStaff / Class lV/GrouP\nIS\nD\nHowever servrn or retired tvlu lti Taskin Staff I\\NT"
+        },
+        {
+          "document": "pm_kisan_faq.txt",
+          "keyword": "retired",
+          "character_offset": 4044,
+          "excerpt": "/ Offices / Departments and their field units, Central or State PSEs and\nAttached offices / Autonomous lnstitutions under Government as well as regular\nemployees of the Local Bodies are not eligible to get benefit under the scheme\nwhose monthly Pension\nStaff / Class lV/GrouP\nIS\nD\nHowever servrn or retired tvlu lti Taskin Staff I\\NTS / Class lV / Grou Dem lo S\n\n[PAGE 3]\nare eligible to get benefit under the Scheme, provided their families are otherwise\neligible and not covered under other exclusion criteria.\n10. Will any individual or farmer family owning more than 2 hectare of cultivable\nland get any benefit under the scheme?\nYes. The ambit of the scheme has been extended to cover all farmer famil"
+        },
+        {
+          "document": "pm_kisan_notice.txt",
+          "keyword": "pension",
+          "character_offset": 5817,
+          "excerpt": "f Central/ State Government Ministries /Offices/Departments and its field units Central or State PSEs and Attached offices /Autonomous Institutions under Government as well as regular employees of the Local Bodies\n(Excluding Multi Tasking Staff /Class IV/Group D employees)\nAll superannuated/retired pensioners whose monthly pension is Rs.10,000/-or more\n(Excluding Multi Tasking Staff / Class IV/Group D employees) of above category\nAll Persons who paid Income Tax in last assessment year\nProfessionals like Doctors, Engineers, Lawyers, Chartered Accountants, and Architects registered with Professional bodies and carrying out profession by undertaking practices.\nBharati"
+        },
+        {
+          "document": "pm_kisan_notice.txt",
+          "keyword": "pension",
+          "character_offset": 5842,
+          "excerpt": "nt Ministries /Offices/Departments and its field units Central or State PSEs and Attached offices /Autonomous Institutions under Government as well as regular employees of the Local Bodies\n(Excluding Multi Tasking Staff /Class IV/Group D employees)\nAll superannuated/retired pensioners whose monthly pension is Rs.10,000/-or more\n(Excluding Multi Tasking Staff / Class IV/Group D employees) of above category\nAll Persons who paid Income Tax in last assessment year\nProfessionals like Doctors, Engineers, Lawyers, Chartered Accountants, and Architects registered with Professional bodies and carrying out profession by undertaking practices.\nBharati"
+        },
+        {
+          "document": "pm_kisan_notice.txt",
+          "keyword": "retired",
+          "character_offset": 5485,
+          "excerpt": "constitutional posts\nFormer and present Ministers/ State Ministers and former/present Members of LokSabha/ RajyaSabha/ State Legislative Assemblies/ State Legislative Councils,former and present Mayors of Municipal Corporations, former and present Chairpersons of District Panchayats.\nAll serving or retired officers and employees of Central/ State Government Ministries /Offices/Departments and its field units Central or State PSEs and Attached offices /Autonomous Institutions under Government as well as regular employees of the Local Bodies\n(Excluding Multi Tasking Staff /Class IV/Group D employees)\nAll superannuated/retired pensioners whose monthly pension is Rs.10,000/-or more\n(Excluding Multi Tas"
+        },
+        {
+          "document": "pm_kisan_notice.txt",
+          "keyword": "retired",
+          "character_offset": 5809,
+          "excerpt": "loyees of Central/ State Government Ministries /Offices/Departments and its field units Central or State PSEs and Attached offices /Autonomous Institutions under Government as well as regular employees of the Local Bodies\n(Excluding Multi Tasking Staff /Class IV/Group D employees)\nAll superannuated/retired pensioners whose monthly pension is Rs.10,000/-or more\n(Excluding Multi Tasking Staff / Class IV/Group D employees) of above category\nAll Persons who paid Income Tax in last assessment year\nProfessionals like Doctors, Engineers, Lawyers, Chartered Accountants, and Architects registered with Professional bodies and carrying out profession by undertaking practices.\nBharati"
+        }
+      ]
+    },
+    "K06": {
+      "status": "REVIEW_REQUIRED",
+      "candidate_matches": 8,
+      "evidence": [
+        {
+          "document": "pm_kisan.txt",
+          "keyword": "income tax",
+          "character_offset": 2625,
+          "excerpt": "regular \n\n[PAGE 3]\n3 \n \nemployees of the Local Bodies (Excluding Multi Tasking Staff / Class IV / Group \nD employees) \n \niv) All superannuated / retired pensioners whose monthly pension is Rs.10,000/- or \nmore (Excluding Multi Tasking Staff / Class IV / Group D employees) \n \nv) All Persons who paid Income Tax in last assessment year. \n \nvi) Professionals like Doctors, Engineers, Lawyers, Chartered Accountants, and \nArchitects registered with Professional bodies and carrying out profession by \nundertaking practices.  \n(c) In case of new beneficiaries being uploaded on the PM-KISAN Portal, all land \nholding farmers’ families who are Non-resident Indians (NRIs) in terms of the provisions \nof the Income T"
+        },
+        {
+          "document": "pm_kisan.txt",
+          "keyword": "income tax",
+          "character_offset": 3027,
+          "excerpt": "ccountants, and \nArchitects registered with Professional bodies and carrying out profession by \nundertaking practices.  \n(c) In case of new beneficiaries being uploaded on the PM-KISAN Portal, all land \nholding farmers’ families who are Non-resident Indians (NRIs) in terms of the provisions \nof the Income Tax Act, 1961 shall be excluded from any benefit under the Scheme. \n4.2 For the purpose of exclusion State / UT Governments can certify the eligibility of \nthe beneficiaries based on self declaration by the beneficiaries. In case beneficiary is \nnot available / does not reside in the village, State / UT Governments may consider \ncertification based on the declaration by other adult member of his / he"
+        },
+        {
+          "document": "pm_kisan.txt",
+          "keyword": "assessment year",
+          "character_offset": 2644,
+          "excerpt": "3 \n \nemployees of the Local Bodies (Excluding Multi Tasking Staff / Class IV / Group \nD employees) \n \niv) All superannuated / retired pensioners whose monthly pension is Rs.10,000/- or \nmore (Excluding Multi Tasking Staff / Class IV / Group D employees) \n \nv) All Persons who paid Income Tax in last assessment year. \n \nvi) Professionals like Doctors, Engineers, Lawyers, Chartered Accountants, and \nArchitects registered with Professional bodies and carrying out profession by \nundertaking practices.  \n(c) In case of new beneficiaries being uploaded on the PM-KISAN Portal, all land \nholding farmers’ families who are Non-resident Indians (NRIs) in terms of the provisions \nof the Income Tax Act, 1961 shall be ex"
+        },
+        {
+          "document": "pm_kisan_faq.txt",
+          "keyword": "income tax",
+          "character_offset": 5567,
+          "excerpt": "ate of 01.02.2019 on\naccount of succession due to death of the landowner?\nYes. The Scheme benefits will be allowed in all such cases where transfer of\nownership of cultivable land has taken place after the cut-off date of 01.02.20'19 on\naccount of succession due to death of the landowner.\n15. ls an income tax payee farmer or his / her spouse eligible to get benefit\nunder the scheme?\n14. Whether transfer of ownership occurred between 01.12.2018 and 31.01.2019\nare eligible for consideration?\nln cases where transfer of ownership of cultivabie land has happened between\n01 .12.2018 and 31.01 .2019 due to any reasons such as purchase, successlon, will,\ngift, etc., the first installment during the financial"
+        },
+        {
+          "document": "pm_kisan_faq.txt",
+          "keyword": "income tax",
+          "character_offset": 6205,
+          "excerpt": "uccesslon, will,\ngift, etc., the first installment during the financial year (2018-19) shall be of\nproportionate amount from date of transfer till 31 .03.2019 with respect to the 4 months\nperiod, provided the families are otherwise eligible as per scheme guidelines.\nNo. rf an member of the famil is income tax a ee in last assessment ear, then the\n\n[PAGE 4]\nfamily is not eligible for benefit under the scheme\n16. What is the definition of 'family' under the Scheme?\nA landholder farmer's family is defined as \"a family comprising of husband, wife and\nminor children who own cultivable land as per the land records of the concerned\nState/UT\". The existing land-ownership system will be used for identification"
+        },
+        {
+          "document": "pm_kisan_faq.txt",
+          "keyword": "assessment year",
+          "character_offset": 2795,
+          "excerpt": "fices /Autonomous lnstitutions under Government as\nwell as regular employees of the Local Bodies (Excluding Multi Tasking staff /\nClass lV/Group D employees)\niv. All su pe ran n uated/retired pensioners\nRs.10,000/-or more(Excluding Ir/ulti Tasking\nem ployees)\nAll Persons who paid lncome Tax in last assessment year\nvi. Professionals like Doctors, Engineers' Lawyers, Chartered\nAccountants, and Architects registered with Professional bodies and carrying\nout profession by undertaking practices.\n8. How many times the benefit will be given in a year?\nUnder the Plv-KlsAN scheme, all landholding farmers' families shall be provided the\nfinancial benefit of Rs.6000/- per annum per family payable in three equal insta"
+        },
+        {
+          "document": "pm_kisan_notice.txt",
+          "keyword": "income tax",
+          "character_offset": 5972,
+          "excerpt": "overnment as well as regular employees of the Local Bodies\n(Excluding Multi Tasking Staff /Class IV/Group D employees)\nAll superannuated/retired pensioners whose monthly pension is Rs.10,000/-or more\n(Excluding Multi Tasking Staff / Class IV/Group D employees) of above category\nAll Persons who paid Income Tax in last assessment year\nProfessionals like Doctors, Engineers, Lawyers, Chartered Accountants, and Architects registered with Professional bodies and carrying out profession by undertaking practices.\nBharati"
+        },
+        {
+          "document": "pm_kisan_notice.txt",
+          "keyword": "assessment year",
+          "character_offset": 5991,
+          "excerpt": "s regular employees of the Local Bodies\n(Excluding Multi Tasking Staff /Class IV/Group D employees)\nAll superannuated/retired pensioners whose monthly pension is Rs.10,000/-or more\n(Excluding Multi Tasking Staff / Class IV/Group D employees) of above category\nAll Persons who paid Income Tax in last assessment year\nProfessionals like Doctors, Engineers, Lawyers, Chartered Accountants, and Architects registered with Professional bodies and carrying out profession by undertaking practices.\nBharati"
+        }
+      ]
+    },
+    "K07": {
+      "status": "REVIEW_REQUIRED",
+      "candidate_matches": 6,
+      "evidence": [
+        {
+          "document": "pm_kisan.txt",
+          "keyword": "professionals",
+          "character_offset": 2668,
+          "excerpt": "cal Bodies (Excluding Multi Tasking Staff / Class IV / Group \nD employees) \n \niv) All superannuated / retired pensioners whose monthly pension is Rs.10,000/- or \nmore (Excluding Multi Tasking Staff / Class IV / Group D employees) \n \nv) All Persons who paid Income Tax in last assessment year. \n \nvi) Professionals like Doctors, Engineers, Lawyers, Chartered Accountants, and \nArchitects registered with Professional bodies and carrying out profession by \nundertaking practices.  \n(c) In case of new beneficiaries being uploaded on the PM-KISAN Portal, all land \nholding farmers’ families who are Non-resident Indians (NRIs) in terms of the provisions \nof the Income Tax Act, 1961 shall be excluded from any benefi"
+        },
+        {
+          "document": "pm_kisan.txt",
+          "keyword": "professional bodies",
+          "character_offset": 2771,
+          "excerpt": "etired pensioners whose monthly pension is Rs.10,000/- or \nmore (Excluding Multi Tasking Staff / Class IV / Group D employees) \n \nv) All Persons who paid Income Tax in last assessment year. \n \nvi) Professionals like Doctors, Engineers, Lawyers, Chartered Accountants, and \nArchitects registered with Professional bodies and carrying out profession by \nundertaking practices.  \n(c) In case of new beneficiaries being uploaded on the PM-KISAN Portal, all land \nholding farmers’ families who are Non-resident Indians (NRIs) in terms of the provisions \nof the Income Tax Act, 1961 shall be excluded from any benefit under the Scheme. \n4.2 For the purpose of exclusion State / UT Governments can certify the eligibility of"
+        },
+        {
+          "document": "pm_kisan_faq.txt",
+          "keyword": "professionals",
+          "character_offset": 2815,
+          "excerpt": "stitutions under Government as\nwell as regular employees of the Local Bodies (Excluding Multi Tasking staff /\nClass lV/Group D employees)\niv. All su pe ran n uated/retired pensioners\nRs.10,000/-or more(Excluding Ir/ulti Tasking\nem ployees)\nAll Persons who paid lncome Tax in last assessment year\nvi. Professionals like Doctors, Engineers' Lawyers, Chartered\nAccountants, and Architects registered with Professional bodies and carrying\nout profession by undertaking practices.\n8. How many times the benefit will be given in a year?\nUnder the Plv-KlsAN scheme, all landholding farmers' families shall be provided the\nfinancial benefit of Rs.6000/- per annum per family payable in three equal installments\nof Rs.200O"
+        },
+        {
+          "document": "pm_kisan_faq.txt",
+          "keyword": "professional bodies",
+          "character_offset": 2917,
+          "excerpt": "staff /\nClass lV/Group D employees)\niv. All su pe ran n uated/retired pensioners\nRs.10,000/-or more(Excluding Ir/ulti Tasking\nem ployees)\nAll Persons who paid lncome Tax in last assessment year\nvi. Professionals like Doctors, Engineers' Lawyers, Chartered\nAccountants, and Architects registered with Professional bodies and carrying\nout profession by undertaking practices.\n8. How many times the benefit will be given in a year?\nUnder the Plv-KlsAN scheme, all landholding farmers' families shall be provided the\nfinancial benefit of Rs.6000/- per annum per family payable in three equal installments\nof Rs.200O/- each, every four months. The period of 1't installment under the scheme\nis from 01 .12 2O18 to 31 03 2019"
+        },
+        {
+          "document": "pm_kisan_notice.txt",
+          "keyword": "professionals",
+          "character_offset": 6007,
+          "excerpt": "ees of the Local Bodies\n(Excluding Multi Tasking Staff /Class IV/Group D employees)\nAll superannuated/retired pensioners whose monthly pension is Rs.10,000/-or more\n(Excluding Multi Tasking Staff / Class IV/Group D employees) of above category\nAll Persons who paid Income Tax in last assessment year\nProfessionals like Doctors, Engineers, Lawyers, Chartered Accountants, and Architects registered with Professional bodies and carrying out profession by undertaking practices.\nBharati"
+        },
+        {
+          "document": "pm_kisan_notice.txt",
+          "keyword": "professional bodies",
+          "character_offset": 6109,
+          "excerpt": "retired pensioners whose monthly pension is Rs.10,000/-or more\n(Excluding Multi Tasking Staff / Class IV/Group D employees) of above category\nAll Persons who paid Income Tax in last assessment year\nProfessionals like Doctors, Engineers, Lawyers, Chartered Accountants, and Architects registered with Professional bodies and carrying out profession by undertaking practices.\nBharati"
+        }
+      ]
+    },
+    "K08": {
+      "status": "REVIEW_REQUIRED",
+      "candidate_matches": 1,
+      "evidence": [
+        {
+          "document": "pm_kisan.txt",
+          "keyword": "resident",
+          "character_offset": 2968,
+          "excerpt": "Professionals like Doctors, Engineers, Lawyers, Chartered Accountants, and \nArchitects registered with Professional bodies and carrying out profession by \nundertaking practices.  \n(c) In case of new beneficiaries being uploaded on the PM-KISAN Portal, all land \nholding farmers’ families who are Non-resident Indians (NRIs) in terms of the provisions \nof the Income Tax Act, 1961 shall be excluded from any benefit under the Scheme. \n4.2 For the purpose of exclusion State / UT Governments can certify the eligibility of \nthe beneficiaries based on self declaration by the beneficiaries. In case beneficiary is \nnot available / does not reside in the village, State / UT Governments may consider \ncertificati"
+        }
+      ]
+    },
+    "K09": {
+      "status": "REVIEW_REQUIRED",
+      "candidate_matches": 16,
+      "evidence": [
+        {
+          "document": "pm_kisan.txt",
+          "keyword": "verification",
+          "character_offset": 12091,
+          "excerpt": "successor. This lineage \nchart shall be submitted before the Gram Sabha for calling objections. After approval of \nthe Gram Sabha, the village level \\ circle level revenue officials will verify and \nauthenticate the Vanshawali and possession of holding. This authenticated list of \nfarmers after due verification of succession chart shall be countersigned by the District \nlevel revenue authority. Farmers’ names, subject to the exclusion criterion after \nfollowing the aforementioned process, shall be uploaded on the PM-Kisan portal along \nwith other required details for this disbursement of benefit under the scheme.”  \n6. Strategy for Implementation  \n \n6.1 The States shall prepare database of eligible ben"
+        },
+        {
+          "document": "pm_kisan.txt",
+          "keyword": "verification",
+          "character_offset": 13281,
+          "excerpt": "ollected for those beneficiaries where it is available \nand for others alternate prescribed documents such as Driving Licence, Voters’ ID Card, \nNREGA Job Card, or any other identification documents issued by Central / State / UT \nGovernments or their authorities, etc. can be collected for identity verification purposes. \nThese three States have been exempted from the requirement of Aadhaar number till \n31.3.2021. In the meantime these States will complete Aadhaar enrolment. States / UTs \nshall ensure that there is no duplication of the payment transferred to eligible families.  \nSpeedy reconciliation in case of wrong / incomplete bank details of the beneficiary \nshould be ensured. \n \n6.2  For the purpo"
+        },
+        {
+          "document": "pm_kisan.txt",
+          "keyword": "verification",
+          "character_offset": 13999,
+          "excerpt": "exclusion States have to take a self-declaration from the \nbeneficiaries as detailed in par 4.2 above. In the said self-declaration taken by the \nStates / UT Governments an undertaking should also be included wherein the consent \nof the beneficiaries should be taken for using the Aadhaar number for verification of his \neligibility for the scheme with the concerned agencies.  This consent of the beneficiary \nshould be “to agree that the department responsible for implementation of the Pradhan \nMantri Kisan Samman Nidhi Yojana in Union Government or the State Government / \nUnion Territory Administration can use the beneficiary Aadhaar number and other \ninformation provided in the declaration to verify the"
+        },
+        {
+          "document": "pm_kisan.txt",
+          "keyword": "verification",
+          "character_offset": 16917,
+          "excerpt": "e amount of \ninstallments transferred to beneficiaries can be transferred by Central Government to \nState / UT Government to cover the expenditure on their PMUs, if established and for \nmeeting other related administrative expenses including cost to be incurred for \nprocurement of stationary, field verification, filling of prescribed formats, their \ncertification and its uploading as well as incentive for field functionaries, publicity, etc. \nStates / UTs will furnish the details of the account to which Administrative Charges are \ncredited by the Central Government. The administrative charges payable to the States / \nUTs will be provided by Government of India based on the volume of work and the \nnumber"
+        },
+        {
+          "document": "pm_kisan.txt",
+          "keyword": "verification",
+          "character_offset": 27166,
+          "excerpt": "account. \nV. Failed / unsuccessful transactions would be reported back by the banking system \nto the DAC&FW, on the day next to the day of reporting of the successful \ntransactions, along with amount involved. \nVI. Details of failed transactions would be made available to States / UTs for further \nverification of beneficiary details and reprocessing. \n10.5 The beneficiary lists would be displayed at Panchayats to ensure greater \ntransparency and information. Further, States / UTs would notify the sanction of benefit \nto the beneficiary through system generated SMS.  In cases of complaints / grievances \nemanating subsequent to publication of beneficiary list, the same should be addressed \nand remedial a"
+        },
+        {
+          "document": "pm_kisan.txt",
+          "keyword": "land records",
+          "character_offset": 1302,
+          "excerpt": "line directly into the bank accounts of the eligible farmers under Direct Benefit \nTransfer mode, subject to certain exclusions. \n \n3. Definition of farmer’s family \n A landholder farmer’s family is defined as “a family comprising of husband, wife \nand minor children who owns cultivable land as per land records of the concerned \nState/UT”.  The existing land-ownership system will be used for identification of \nbeneficiaries for calculation of benefit.     \n \n4 Exclusions \n \n4.1 The following categories of beneficiaries of higher economic status shall not be \neligible for benefit under the scheme: \n \n(a) All Institutional Land holders; and \n \n(b) Farmer families in which one or more of its members belong"
+        },
+        {
+          "document": "pm_kisan.txt",
+          "keyword": "land records",
+          "character_offset": 3738,
+          "excerpt": "family. In case \nof incorrect self declaration, beneficiary shall be liable for recovery of transferred \nfinancial benefit and other penal actions as per law. \n5. Methodology for calculation of benefit \n5.1 The benefit shall be paid to only those farmers’ families whose names are \nentered into the land records. Exception has, however, been made for North-East \nStates and Jharkhand in this regard. \n \n5.2 The cut-off date for determination of eligibility of beneficiaries under the scheme \nshall be 01.02.2019 and no changes thereafter shall be considered for eligibility of \nbenefit under the scheme for next 5 years. However, this date is not applicable when \ntransfer of ownership of cultivable land takes"
+        },
+        {
+          "document": "pm_kisan.txt",
+          "keyword": "land records",
+          "character_offset": 4555,
+          "excerpt": "r of ownership of cultivable \nland takes place on account of succession due to death of the landowner. However, \nthose eligible farmers whose names have been entered in the land record after \n01.12.2018 till 01.02.2019 shall be eligible for the benefits from the date of entry of land \nrights in the land records. In such cases where, transfer of ownership of cultivable land \nhas happened due to any reason which could be purchase, succession, will, gift, etc., \nbetween 01.12.2018 and 31.01.2019, the installment pertaining to the 4-monthly period \n/ trimester December, 2018 - March, 2019 during the financial year (2018-19) shall be \nproportionate amount from date of transfer till 31.03.2019 with respect to"
+        },
+        {
+          "document": "pm_kisan.txt",
+          "keyword": "land records",
+          "character_offset": 5018,
+          "excerpt": "between 01.12.2018 and 31.01.2019, the installment pertaining to the 4-monthly period \n/ trimester December, 2018 - March, 2019 during the financial year (2018-19) shall be \nproportionate amount from date of transfer till 31.03.2019 with respect to the 4 months \nperiod. \n \n5.3.1 In cases where the land records have not been updated for rights accruing due to \nsuccession on account of the death of land owners before 01.12.2018, such updation of \nland records may be done by the States in a time bound manner.  The successors \n\n[PAGE 4]\n4 \n \nwhose names are entered in land records for rights accrued as aforementioned shall be \neligible subject to fulfilment of other conditions of the Scheme and the exclusi"
+        },
+        {
+          "document": "pm_kisan.txt",
+          "keyword": "land records",
+          "character_offset": 5168,
+          "excerpt": "year (2018-19) shall be \nproportionate amount from date of transfer till 31.03.2019 with respect to the 4 months \nperiod. \n \n5.3.1 In cases where the land records have not been updated for rights accruing due to \nsuccession on account of the death of land owners before 01.12.2018, such updation of \nland records may be done by the States in a time bound manner.  The successors \n\n[PAGE 4]\n4 \n \nwhose names are entered in land records for rights accrued as aforementioned shall be \neligible subject to fulfilment of other conditions of the Scheme and the exclusion \nclauses.  \n \n5.3.2 Clause 5.3 of the Operational Guidelines, which provides for proportionate \namount of financial benefit under the scheme to be"
+        },
+        {
+          "document": "pm_kisan_faq.txt",
+          "keyword": "verification",
+          "character_offset": 8245,
+          "excerpt": "sued to most of the citizens, and therefore these States have been\nexempted from the requirement till 31't N/arch, 2020. ln these States / UTs,\nAadhaar number shall be collected for those beneficiaries where it is available\nand for others alternate prescribed documents can be collected for identity\nverification purposes by the States/UT Governments, like Aadhaar Enrollment\n18. ls any person / farmer who is cultivating a land but is not having the land\nholding in his / her own name, for example tenant farmers, is eligible to get\nbenefit under the Scheme?\n\n[PAGE 5]\n(iii)\n(iv)\nNumber and / or any other prescribed documents for purposes of the\nidentification such as Driving Licence, Voters' lD Card, NREGA J"
+        },
+        {
+          "document": "pm_kisan_faq.txt",
+          "keyword": "verification",
+          "character_offset": 10284,
+          "excerpt": "link, the farmers can submit\ntheir details online. The online Form has certain mandatory fields as well\nself-declaration regarding the eligibility. Once the Form is filled in and\nsubmitted successfully by the farmer, the same is forwarded by an\nautomated process to the State Nodal Officer (SNO) for verification. The\nSNO verifies the details filled in by the farmer and uploads the verified\ndata on the PM-KISAN portal. Thereafter the data is processed through\nan established system for payment.\nEdit Aadhaar details - Through this link the farmer can edit his/ her\nname himself/ herself as per details in the Aadhaar Card. The edited\nname then gets updated after authentication through the system.\n(ii)\n(iii) B"
+        },
+        {
+          "document": "pm_kisan_faq.txt",
+          "keyword": "verification",
+          "character_offset": 15578,
+          "excerpt": "uk I District level\nprocess the data and transfer them to State Nodal Officers (SNOs).\nd) State Nodal Officers finally authenticate the data and upload them in batches from\ntime{o-time on the portal.\nasses throu haThe data of beneficiaries u loaded b\nI\nthe State Nodal Officers\n\n[PAGE 8]\nmulti-level verification by the National lnformatics Centre (NlC), the Public Finance\nManagement System (PF[MS) and the banks.\nf,1 Based on the verified / validated data the SNOs sign the Request For Transfer\n(RFT) of fund containing the total number of beneficiaries contained in a particular\nbatch and total amount of fund to be transferred for that batch, and upload it on the\nportal.\ng) Based on the RFT, the PFMS issues"
+        },
+        {
+          "document": "pm_kisan_faq.txt",
+          "keyword": "land records",
+          "character_offset": 6508,
+          "excerpt": "ome tax a ee in last assessment ear, then the\n\n[PAGE 4]\nfamily is not eligible for benefit under the scheme\n16. What is the definition of 'family' under the Scheme?\nA landholder farmer's family is defined as \"a family comprising of husband, wife and\nminor children who own cultivable land as per the land records of the concerned\nState/UT\". The existing land-ownership system will be used for identification of\nbeneficiaries for calculation of benefit.\n17. ls any person / farmer who is not having land holding in his / her own name,\nbut is cultivating land owned by his / her father / forefathers is eligible to get\nbenefit under the Scheme?\nNo. The land must be in his / her own name. lf the land ownership has"
+        },
+        {
+          "document": "pm_kisan_faq.txt",
+          "keyword": "duplicate",
+          "character_offset": 11218,
+          "excerpt": "case of landholding owned by family members are spread across different\nrevenue records in the same or different villa how thees, districts States\n(i)\n\n[PAGE 6]\nln such cases, the farmer's family will entitled to get the benefit at one place only. The\nState Nodal Officers (SNOs) will ensure that no duplicate payments are released to\nany family.\nbenefit will be transferred to the family?\n24. lf there are multiple farmers' families whose names are recorded on a single\nlandholding whether each farmer's family is eligible to get benefit of the\nscheme? lf so, what is the quantum of minimum financial benefit that such\nfamilies will get under the scheme?\nEach of such farmer family would be separately eligib"
+        },
+        {
+          "document": "pm_kisan_notice.txt",
+          "keyword": "verification",
+          "character_offset": 1155,
+          "excerpt": "idelines. These include, for example:\n(i) Farmers who acquired land ownership after 01-02-2019,\n(ii) Cases where more than one family member is receiving benefits (e.g., both husband and wife, an adult member and minor, etc.).\nThe benefits for such cases have been temporarily withheld till physical verification is completed.\nFarmers are requested to check their eligibility status on Know Your Status (KYS) of PM KISAN website/ mobile app or Kisan eMitra chatbot for further details.\nPeriod Wise Number of Farmers Benefited\n9,39,06,354\nAUG-NOV 2026-27\n9,57,71,839\nAPR-JUL 2026-27\n9,45,85,174\nDEC-MAR 2025-26\n9,38,03,991\nAUG-NOV 2025-26\n10,42,76,560\nAPR-JUL 2025-26\n10,06,85,615\nDEC-MAR 2024-25\n9,59,28,628\nAUG-"
+        }
+      ]
+    }
+  },
+  "PM-UJJWALA": {
+    "U01": {
+      "status": "REVIEW_REQUIRED",
+      "candidate_matches": 12,
+      "evidence": [
+        {
+          "document": "pm_ujjwala.txt",
+          "keyword": "woman",
+          "character_offset": 311,
+          "excerpt": "Ujjwala 2.0 Connection\nPradhan Mantri Ujjwala Yojana\nHome\nAbout PMUY\nApply for New PMUY Connection\nPAHAL\nInformation Corner\nGallery\nFAQs\nContact Us\nE-KYC\nSafety Pledge\nClick Here\nto apply for New PMUY Connection\nEligibility criteria to avail connection under PMUY Connection\nThe applicant must be a woman who has attained 18 years of age.\nThere should be no other LPG connection from any Oil Marketing Company (OMC) within the same household.\nThe adult woman must belong to a poor household based on submission of a deprivation declaration (as per prescribed format).\nDocuments required\nKnow Your Customer (KYC) application form.\nProof of Identity (Aadhaar copy of Applicant)\nProof of Address (only in ca"
+        },
+        {
+          "document": "pm_ujjwala.txt",
+          "keyword": "woman",
+          "character_offset": 465,
+          "excerpt": "Safety Pledge\nClick Here\nto apply for New PMUY Connection\nEligibility criteria to avail connection under PMUY Connection\nThe applicant must be a woman who has attained 18 years of age.\nThere should be no other LPG connection from any Oil Marketing Company (OMC) within the same household.\nThe adult woman must belong to a poor household based on submission of a deprivation declaration (as per prescribed format).\nDocuments required\nKnow Your Customer (KYC) application form.\nProof of Identity (Aadhaar copy of Applicant)\nProof of Address (only in case Address in Aadhaar is different from currently residing address) (Self Declaration as per Annexure I for migrant applicants)\nRation Card issued by the"
+        },
+        {
+          "document": "pm_ujjwala_faq.txt",
+          "keyword": "woman",
+          "character_offset": 277,
+          "excerpt": "PMUY : Home\nPradhan Mantri Ujjwala Yojana 2.0\nHome\nAbout PMUY\nApply for New PMUY connection\nPAHAL\nInformation Corner\nGallery\nFAQs\nContact Us\nE-KYC\nSafety Pledge\nFREQUENTLY ASKED QUESTIONS ON UJJWALA Scheme\nQ1\nWho is the eligible beneficiary under the PMUY scheme?\nAns :-\nAdult woman from poor household Based on submission of a Deprivation declaration (as per standard format).\nTo be eligible for a PMUY connection, the household must not have an existing LPG connection registered in the name of any family member listed in the family composition document.\nQ2\nWhat is the criterion to ascertain a Poor household under PMUY Scheme?\nAns :-\nThe deprivation declaration submitted by th"
+        },
+        {
+          "document": "pm_ujjwala_faq.txt",
+          "keyword": "woman",
+          "character_offset": 13505,
+          "excerpt": "(BASE) → Aadhaar Seeding/Deseeding\nAlternatively, consumer can:\nContact their respective LPG distributorship,\nCall the general helpline number: 1800 2333 555, or 1800 266 6696\nRaise a grievance through the respective OMC websites, consumer portals, or mobile applications.\nEligibility Criteria\nAdult woman belonging to any of the following categories.\nSC Households\nST Households\nPradhan Mantri Awas Yojana (Gramin)\nMost Backward Classes\nAntyodaya Anna Yojana (AAY)\nTea and Ex- Tea Garden tribes\nForest Dwellers\nPeople residing in Islands and River Islands\nSECC Households (AHL TIN)\nPoor Household as per 14-point declaration\nApplicant must have attained 18 years of age.\nThere should not be any other LPG"
+        },
+        {
+          "document": "pm_ujjwala_faq.txt",
+          "keyword": "female",
+          "character_offset": 5259,
+          "excerpt": "?\nAns :-\nAs Ration Card is only for the purpose of identifying the family Composition of the beneficiary, any type of digitized Ration card/family composition document as issued by the respective state to be collected from the applicant.\nQ12\nCan PMUY Connection be released to Poor Household with no female adult members?\nAns :-\nNo. PMUY connections can only be released in the name of adult female members of the Poor household.\nQ13\nCan a male member apply for a connection under PMUY?\nAns :-\nNo.\nQ14\nWhether a connection can be given to a female who is minor and claiming to be an only female member in the household?\nAns :-\nNo.\nQ15\nWhether a connection can be given to a male member in the household if"
+        },
+        {
+          "document": "pm_ujjwala_faq.txt",
+          "keyword": "female",
+          "character_offset": 5351,
+          "excerpt": "beneficiary, any type of digitized Ration card/family composition document as issued by the respective state to be collected from the applicant.\nQ12\nCan PMUY Connection be released to Poor Household with no female adult members?\nAns :-\nNo. PMUY connections can only be released in the name of adult female members of the Poor household.\nQ13\nCan a male member apply for a connection under PMUY?\nAns :-\nNo.\nQ14\nWhether a connection can be given to a female who is minor and claiming to be an only female member in the household?\nAns :-\nNo.\nQ15\nWhether a connection can be given to a male member in the household if there are no female members or the female member is a minor?\nAns :-\nNo.\nQ16\nWhether a connec"
+        },
+        {
+          "document": "pm_ujjwala_faq.txt",
+          "keyword": "female",
+          "character_offset": 5500,
+          "excerpt": "Can PMUY Connection be released to Poor Household with no female adult members?\nAns :-\nNo. PMUY connections can only be released in the name of adult female members of the Poor household.\nQ13\nCan a male member apply for a connection under PMUY?\nAns :-\nNo.\nQ14\nWhether a connection can be given to a female who is minor and claiming to be an only female member in the household?\nAns :-\nNo.\nQ15\nWhether a connection can be given to a male member in the household if there are no female members or the female member is a minor?\nAns :-\nNo.\nQ16\nWhether a connection can be given to a deceased female member in the household if there are only male members now and her name is still appearing in the Ration card"
+        },
+        {
+          "document": "pm_ujjwala_faq.txt",
+          "keyword": "female",
+          "character_offset": 5547,
+          "excerpt": "old with no female adult members?\nAns :-\nNo. PMUY connections can only be released in the name of adult female members of the Poor household.\nQ13\nCan a male member apply for a connection under PMUY?\nAns :-\nNo.\nQ14\nWhether a connection can be given to a female who is minor and claiming to be an only female member in the household?\nAns :-\nNo.\nQ15\nWhether a connection can be given to a male member in the household if there are no female members or the female member is a minor?\nAns :-\nNo.\nQ16\nWhether a connection can be given to a deceased female member in the household if there are only male members now and her name is still appearing in the Ration card or family composition document?\nAns :-\nNo.\nQ17"
+        },
+        {
+          "document": "pm_ujjwala_faq.txt",
+          "keyword": "female",
+          "character_offset": 5678,
+          "excerpt": "household.\nQ13\nCan a male member apply for a connection under PMUY?\nAns :-\nNo.\nQ14\nWhether a connection can be given to a female who is minor and claiming to be an only female member in the household?\nAns :-\nNo.\nQ15\nWhether a connection can be given to a male member in the household if there are no female members or the female member is a minor?\nAns :-\nNo.\nQ16\nWhether a connection can be given to a deceased female member in the household if there are only male members now and her name is still appearing in the Ration card or family composition document?\nAns :-\nNo.\nQ17\nIs Biometric Aadhaar authentication (eKYC) mandatory for connections enrolled under the PMUY scheme? If so, how is it carried out?"
+        },
+        {
+          "document": "pm_ujjwala_faq.txt",
+          "keyword": "female",
+          "character_offset": 5700,
+          "excerpt": "ale member apply for a connection under PMUY?\nAns :-\nNo.\nQ14\nWhether a connection can be given to a female who is minor and claiming to be an only female member in the household?\nAns :-\nNo.\nQ15\nWhether a connection can be given to a male member in the household if there are no female members or the female member is a minor?\nAns :-\nNo.\nQ16\nWhether a connection can be given to a deceased female member in the household if there are only male members now and her name is still appearing in the Ration card or family composition document?\nAns :-\nNo.\nQ17\nIs Biometric Aadhaar authentication (eKYC) mandatory for connections enrolled under the PMUY scheme? If so, how is it carried out?\nAns :-\nYes. Biometric"
+        },
+        {
+          "document": "pm_ujjwala_faq.txt",
+          "keyword": "female",
+          "character_offset": 5789,
+          "excerpt": "given to a female who is minor and claiming to be an only female member in the household?\nAns :-\nNo.\nQ15\nWhether a connection can be given to a male member in the household if there are no female members or the female member is a minor?\nAns :-\nNo.\nQ16\nWhether a connection can be given to a deceased female member in the household if there are only male members now and her name is still appearing in the Ration card or family composition document?\nAns :-\nNo.\nQ17\nIs Biometric Aadhaar authentication (eKYC) mandatory for connections enrolled under the PMUY scheme? If so, how is it carried out?\nAns :-\nYes. Biometric Aadhaar authentication is mandatory and it will be carried out by the LPG distributor of"
+        },
+        {
+          "document": "pm_ujjwala_faq.txt",
+          "keyword": "female",
+          "character_offset": 10196,
+          "excerpt": "o Q (6).\nQ27\nIs Pre- Installation inspection mandatory.\nAns :-\nYes. Prior to release of a PMUY connection, pre-installation Inspection will be carried out at Applicant's Premise as per standard format.\nQ28\nThe ration card issued by the State, which does not have the complete list of family members. Female RC holders have their father's name on the RC even after marriage. How is the family composition to be established in such cases for Aadhaar seeding of family members?\nAns :-\nIn in such case where family composition is not defined under Ration Card, the applicant needs to submit any other document issued by Central/State Govt. certifying family composition which contains the complete family compo"
+        }
+      ]
+    },
+    "U02": {
+      "status": "REVIEW_REQUIRED",
+      "candidate_matches": 8,
+      "evidence": [
+        {
+          "document": "pm_ujjwala.txt",
+          "keyword": "18 years",
+          "character_offset": 334,
+          "excerpt": "Pradhan Mantri Ujjwala Yojana\nHome\nAbout PMUY\nApply for New PMUY Connection\nPAHAL\nInformation Corner\nGallery\nFAQs\nContact Us\nE-KYC\nSafety Pledge\nClick Here\nto apply for New PMUY Connection\nEligibility criteria to avail connection under PMUY Connection\nThe applicant must be a woman who has attained 18 years of age.\nThere should be no other LPG connection from any Oil Marketing Company (OMC) within the same household.\nThe adult woman must belong to a poor household based on submission of a deprivation declaration (as per prescribed format).\nDocuments required\nKnow Your Customer (KYC) application form.\nProof of Identity (Aadhaar copy of Applicant)\nProof of Address (only in case Address in Aadhaar is d"
+        },
+        {
+          "document": "pm_ujjwala.txt",
+          "keyword": "age",
+          "character_offset": 346,
+          "excerpt": "tri Ujjwala Yojana\nHome\nAbout PMUY\nApply for New PMUY Connection\nPAHAL\nInformation Corner\nGallery\nFAQs\nContact Us\nE-KYC\nSafety Pledge\nClick Here\nto apply for New PMUY Connection\nEligibility criteria to avail connection under PMUY Connection\nThe applicant must be a woman who has attained 18 years of age.\nThere should be no other LPG connection from any Oil Marketing Company (OMC) within the same household.\nThe adult woman must belong to a poor household based on submission of a deprivation declaration (as per prescribed format).\nDocuments required\nKnow Your Customer (KYC) application form.\nProof of Identity (Aadhaar copy of Applicant)\nProof of Address (only in case Address in Aadhaar is differen"
+        },
+        {
+          "document": "pm_ujjwala_faq.txt",
+          "keyword": "18 years",
+          "character_offset": 13860,
+          "excerpt": "Households\nST Households\nPradhan Mantri Awas Yojana (Gramin)\nMost Backward Classes\nAntyodaya Anna Yojana (AAY)\nTea and Ex- Tea Garden tribes\nForest Dwellers\nPeople residing in Islands and River Islands\nSECC Households (AHL TIN)\nPoor Household as per 14-point declaration\nApplicant must have attained 18 years of age.\nThere should not be any other LPG connections in the same household.\nSafety Video\nDocuments Required\nKnow Your Customer(KYC)\nRation Card issued by the State from which application is being made/ other State Govt. document certifying family composition/ Self-Declaration as per Annexure I (for migrant applicants)\nAadhaar of beneficiary and adult family members appearing in document at Sl. 2"
+        },
+        {
+          "document": "pm_ujjwala_faq.txt",
+          "keyword": "age",
+          "character_offset": 4301,
+          "excerpt": "Single bottle Cylinder or 5 Kg Double bottle cylinder connection.\nQ8\nWhat document can be produced as Proof of Identity (POI) and Proof of Address (POA)?\nAns :-\nPlease refer to reply to Question 6.\nQ9\nUnder the PMUY scheme, is it mandatory to collect Aadhaar for all adult family members as per the age in ration card?\nAns :-\nYes, the adult family members are to be ascertained based on the age as on date of KYC, and Aadhaar details of all adult family members to be collected from the applicant.\nQ10\nWhat should I do if my Aadhaar or family members' Aadhaar is not updated or contains errors or is inactive?\nAns :-\nYou must get your Aadhaar details corrected/updated at the nearest Aadhaar Seva Kendr"
+        },
+        {
+          "document": "pm_ujjwala_faq.txt",
+          "keyword": "age",
+          "character_offset": 4393,
+          "excerpt": "roduced as Proof of Identity (POI) and Proof of Address (POA)?\nAns :-\nPlease refer to reply to Question 6.\nQ9\nUnder the PMUY scheme, is it mandatory to collect Aadhaar for all adult family members as per the age in ration card?\nAns :-\nYes, the adult family members are to be ascertained based on the age as on date of KYC, and Aadhaar details of all adult family members to be collected from the applicant.\nQ10\nWhat should I do if my Aadhaar or family members' Aadhaar is not updated or contains errors or is inactive?\nAns :-\nYou must get your Aadhaar details corrected/updated at the nearest Aadhaar Seva Kendra or online through UIDAI website (\nhttps://uidai.gov.in/en/my-aadhaar/update-aadhaar.html\n)"
+        },
+        {
+          "document": "pm_ujjwala_faq.txt",
+          "keyword": "age",
+          "character_offset": 10265,
+          "excerpt": "rior to release of a PMUY connection, pre-installation Inspection will be carried out at Applicant's Premise as per standard format.\nQ28\nThe ration card issued by the State, which does not have the complete list of family members. Female RC holders have their father's name on the RC even after marriage. How is the family composition to be established in such cases for Aadhaar seeding of family members?\nAns :-\nIn in such case where family composition is not defined under Ration Card, the applicant needs to submit any other document issued by Central/State Govt. certifying family composition which contains the complete family composition details of the applicant.\nQ29\nAre there any categories like"
+        },
+        {
+          "document": "pm_ujjwala_faq.txt",
+          "keyword": "age",
+          "character_offset": 11096,
+          "excerpt": "the applicant to select whether she belongs to General or SC or ST or other caste category.\nQ30\nIf I do not have a Ration Card, what other document can I provide as family composition proof?\nAns :-\nYou may submit a valid state/central government-issued family composition document showing names and ages of all family members.Additionally you will be required to submit Aadhaar number and Copy of Aadhaar card of all adult family members as mentioned in the family composition document.\nQ31\nI have a PNG connection. I heard that I can take an LPG connection as well. Can I get a PMUY connection?\nAns :-\nPNG connection holders are only allowed to take Non subsidized LPG connection. So, You can not get"
+        },
+        {
+          "document": "pm_ujjwala_faq.txt",
+          "keyword": "age",
+          "character_offset": 13872,
+          "excerpt": "T Households\nPradhan Mantri Awas Yojana (Gramin)\nMost Backward Classes\nAntyodaya Anna Yojana (AAY)\nTea and Ex- Tea Garden tribes\nForest Dwellers\nPeople residing in Islands and River Islands\nSECC Households (AHL TIN)\nPoor Household as per 14-point declaration\nApplicant must have attained 18 years of age.\nThere should not be any other LPG connections in the same household.\nSafety Video\nDocuments Required\nKnow Your Customer(KYC)\nRation Card issued by the State from which application is being made/ other State Govt. document certifying family composition/ Self-Declaration as per Annexure I (for migrant applicants)\nAadhaar of beneficiary and adult family members appearing in document at Sl. 2\nProof"
+        }
+      ]
+    },
+    "U03": {
+      "status": "REVIEW_REQUIRED",
+      "candidate_matches": 13,
+      "evidence": [
+        {
+          "document": "pm_ujjwala.txt",
+          "keyword": "lpg connection",
+          "character_offset": 376,
+          "excerpt": "PMUY\nApply for New PMUY Connection\nPAHAL\nInformation Corner\nGallery\nFAQs\nContact Us\nE-KYC\nSafety Pledge\nClick Here\nto apply for New PMUY Connection\nEligibility criteria to avail connection under PMUY Connection\nThe applicant must be a woman who has attained 18 years of age.\nThere should be no other LPG connection from any Oil Marketing Company (OMC) within the same household.\nThe adult woman must belong to a poor household based on submission of a deprivation declaration (as per prescribed format).\nDocuments required\nKnow Your Customer (KYC) application form.\nProof of Identity (Aadhaar copy of Applicant)\nProof of Address (only in case Address in Aadhaar is different from currently residing address) (Self"
+        },
+        {
+          "document": "pm_ujjwala.txt",
+          "keyword": "household",
+          "character_offset": 444,
+          "excerpt": "FAQs\nContact Us\nE-KYC\nSafety Pledge\nClick Here\nto apply for New PMUY Connection\nEligibility criteria to avail connection under PMUY Connection\nThe applicant must be a woman who has attained 18 years of age.\nThere should be no other LPG connection from any Oil Marketing Company (OMC) within the same household.\nThe adult woman must belong to a poor household based on submission of a deprivation declaration (as per prescribed format).\nDocuments required\nKnow Your Customer (KYC) application form.\nProof of Identity (Aadhaar copy of Applicant)\nProof of Address (only in case Address in Aadhaar is different from currently residing address) (Self Declaration as per Annexure I for migrant applicants)\nRation Ca"
+        },
+        {
+          "document": "pm_ujjwala.txt",
+          "keyword": "household",
+          "character_offset": 493,
+          "excerpt": "apply for New PMUY Connection\nEligibility criteria to avail connection under PMUY Connection\nThe applicant must be a woman who has attained 18 years of age.\nThere should be no other LPG connection from any Oil Marketing Company (OMC) within the same household.\nThe adult woman must belong to a poor household based on submission of a deprivation declaration (as per prescribed format).\nDocuments required\nKnow Your Customer (KYC) application form.\nProof of Identity (Aadhaar copy of Applicant)\nProof of Address (only in case Address in Aadhaar is different from currently residing address) (Self Declaration as per Annexure I for migrant applicants)\nRation Card issued by the State from which application is"
+        },
+        {
+          "document": "pm_ujjwala_faq.txt",
+          "keyword": "lpg connection",
+          "character_offset": 456,
+          "excerpt": "edge\nFREQUENTLY ASKED QUESTIONS ON UJJWALA Scheme\nQ1\nWho is the eligible beneficiary under the PMUY scheme?\nAns :-\nAdult woman from poor household Based on submission of a Deprivation declaration (as per standard format).\nTo be eligible for a PMUY connection, the household must not have an existing LPG connection registered in the name of any family member listed in the family composition document.\nQ2\nWhat is the criterion to ascertain a Poor household under PMUY Scheme?\nAns :-\nThe deprivation declaration submitted by the applicant is the basic criteria to consider it as an eligible Poor household under the scheme.\nQ3\nWhat are the benefits in PMUY?\nAns :-\nA PMUY beneficiary receives Security deposit free"
+        },
+        {
+          "document": "pm_ujjwala_faq.txt",
+          "keyword": "lpg connection",
+          "character_offset": 870,
+          "excerpt": "he criterion to ascertain a Poor household under PMUY Scheme?\nAns :-\nThe deprivation declaration submitted by the applicant is the basic criteria to consider it as an eligible Poor household under the scheme.\nQ3\nWhat are the benefits in PMUY?\nAns :-\nA PMUY beneficiary receives Security deposit free LPG Connection with no installation charges which covers:\n14.2 Kg LPG Cylinder/5 Kg LPG Cylinder(s)\nDomestic Pressure Regulator\n1.2 m Surakhsa Hose pipe\nDGCC booklet\nFree first refill(s)\nFree two burner stove\nA PMUY beneficiary does not need to pay any amount to the distributor for any of the above.\nQ4\nHow can one apply for LPG connection under the scheme?\nAns :-\nApplicants can apply via following methods:\nOnli"
+        },
+        {
+          "document": "pm_ujjwala_faq.txt",
+          "keyword": "lpg connection",
+          "character_offset": 1196,
+          "excerpt": "tallation charges which covers:\n14.2 Kg LPG Cylinder/5 Kg LPG Cylinder(s)\nDomestic Pressure Regulator\n1.2 m Surakhsa Hose pipe\nDGCC booklet\nFree first refill(s)\nFree two burner stove\nA PMUY beneficiary does not need to pay any amount to the distributor for any of the above.\nQ4\nHow can one apply for LPG connection under the scheme?\nAns :-\nApplicants can apply via following methods:\nOnline\n– Customers can apply online through the application form available at\nhttps://pmuy.gov.in\nor visit the nearest CSC Centre for assistance in submitting the application. There is no fee for self-submission. However, a charge of ₹20 will be applicable if the application is submitted through CSC Centres.\nOffline\n– Customers"
+        },
+        {
+          "document": "pm_ujjwala_faq.txt",
+          "keyword": "lpg connection",
+          "character_offset": 2164,
+          "excerpt": "fee is applicable for the state, same has to be paid by the beneficiary)\n5(b). Can customers avail LPG Stove and First refill, free of Cost?\nYes, Under PMUY scheme, OMCs will be providing LPG stove and First Refill at free of Cost to the customer. Hence, customers need not pay anything while taking LPG connection under the scheme.\nQ6\nWhich documents are mandatory to be submitted by an applicant for enrolment under PMUY Scheme?\nAns :-\nThe applicant must provide following documents:\nApplication/KYC form in the standard format, affixed with the applicant's recent photograph and bearing their signature.\nCopy of Aadhaar card of Applicant as Proof of identity (PoI)\nCopy of Aadhaar card of all adult family membe"
+        },
+        {
+          "document": "pm_ujjwala_faq.txt",
+          "keyword": "lpg connection",
+          "character_offset": 9772,
+          "excerpt": "n. Whether the new split family can avail a PMUY Connection?\nAns :-\nIn case the family is split and Aadhaar of family members are linked with previous connection, the applicant needs to contact the concerned distributor / OMC to delete/inactivate the family members moved out of the household having LPG connection by submitting a new ration card. After which, the applicant can submit all the documents mentioned in reply to Q (6).\nQ27\nIs Pre- Installation inspection mandatory.\nAns :-\nYes. Prior to release of a PMUY connection, pre-installation Inspection will be carried out at Applicant's Premise as per standard format.\nQ28\nThe ration card issued by the State, which does not have the complete list of family"
+        },
+        {
+          "document": "pm_ujjwala_faq.txt",
+          "keyword": "lpg connection",
+          "character_offset": 11340,
+          "excerpt": "nt-issued family composition document showing names and ages of all family members.Additionally you will be required to submit Aadhaar number and Copy of Aadhaar card of all adult family members as mentioned in the family composition document.\nQ31\nI have a PNG connection. I heard that I can take an LPG connection as well. Can I get a PMUY connection?\nAns :-\nPNG connection holders are only allowed to take Non subsidized LPG connection. So, You can not get a PMUY connection as well as a Non PMUY subsidized connection.\nQ32\nI am a PMUY connection holder. I am taking a PNG connection. Can I sell / give my Cylinder and stove to my neighbor?\nAns :-\nThe PMUY cylinder and stove are subsidized assets and cannot be"
+        },
+        {
+          "document": "pm_ujjwala_faq.txt",
+          "keyword": "lpg connection",
+          "character_offset": 11463,
+          "excerpt": "mit Aadhaar number and Copy of Aadhaar card of all adult family members as mentioned in the family composition document.\nQ31\nI have a PNG connection. I heard that I can take an LPG connection as well. Can I get a PMUY connection?\nAns :-\nPNG connection holders are only allowed to take Non subsidized LPG connection. So, You can not get a PMUY connection as well as a Non PMUY subsidized connection.\nQ32\nI am a PMUY connection holder. I am taking a PNG connection. Can I sell / give my Cylinder and stove to my neighbor?\nAns :-\nThe PMUY cylinder and stove are subsidized assets and cannot be sold or transferred to anyone else. You need to surrender the asset back to the Oil marketing companies and request for ter"
+        },
+        {
+          "document": "pm_ujjwala_faq.txt",
+          "keyword": "lpg connection",
+          "character_offset": 11898,
+          "excerpt": "am taking a PNG connection. Can I sell / give my Cylinder and stove to my neighbor?\nAns :-\nThe PMUY cylinder and stove are subsidized assets and cannot be sold or transferred to anyone else. You need to surrender the asset back to the Oil marketing companies and request for termination of the PMUY LPG connection through your distributor.\nQ33\nI have submitted my PMUY application but haven't received any update. What should I do?\nAns :-\nThe status of connection can be obtained from the distributor or by contacting toll free number – 1800 266 6696.\nQ34\nI received my PMUY connection a few months back, but I am not getting the subsidy for my LPG refills (or) I have been using my PMUY connection for the past t"
+        },
+        {
+          "document": "pm_ujjwala_faq.txt",
+          "keyword": "lpg connection",
+          "character_offset": 13907,
+          "excerpt": "jana (Gramin)\nMost Backward Classes\nAntyodaya Anna Yojana (AAY)\nTea and Ex- Tea Garden tribes\nForest Dwellers\nPeople residing in Islands and River Islands\nSECC Households (AHL TIN)\nPoor Household as per 14-point declaration\nApplicant must have attained 18 years of age.\nThere should not be any other LPG connections in the same household.\nSafety Video\nDocuments Required\nKnow Your Customer(KYC)\nRation Card issued by the State from which application is being made/ other State Govt. document certifying family composition/ Self-Declaration as per Annexure I (for migrant applicants)\nAadhaar of beneficiary and adult family members appearing in document at Sl. 2\nProof of Address - Aadhaar will be taken as Proof of"
+        },
+        {
+          "document": "pm_ujjwala_faq.txt",
+          "keyword": "lpg connection",
+          "character_offset": 14650,
+          "excerpt": "s if the connection is required in the same address. In that case only Aadhaar is sufficient.\nBank Account Number and IFSC\nOther Forms\nMandate For Giving up LPG Subsidy (To be submitted to LPG distributor)\nGrievance Redressal Form for PAHAL (DBTL) Scheme\nUnified Form for transfer/ Regularization of LPG connection\nDeclaration for the loss of Subscription/ Termination Voucher\nDeclaration for new connection or connection against Termination Voucher\nFormat For reactivation of LPG connection\nNPCI form for Aadhaar linking with bank (To be submitted to Bank)\nPMUY Benefits\nCash assistance for PMUY connections is provided by Government of India - Rs. 1600 (for a connection 14.2kg cylinder/ Rs. 1150 for a 5 kg cyli"
+        }
+      ]
+    },
+    "U04": {
+      "status": "REVIEW_REQUIRED",
+      "candidate_matches": 13,
+      "evidence": [
+        {
+          "document": "pm_ujjwala.txt",
+          "keyword": "deprivation",
+          "character_offset": 528,
+          "excerpt": "ibility criteria to avail connection under PMUY Connection\nThe applicant must be a woman who has attained 18 years of age.\nThere should be no other LPG connection from any Oil Marketing Company (OMC) within the same household.\nThe adult woman must belong to a poor household based on submission of a deprivation declaration (as per prescribed format).\nDocuments required\nKnow Your Customer (KYC) application form.\nProof of Identity (Aadhaar copy of Applicant)\nProof of Address (only in case Address in Aadhaar is different from currently residing address) (Self Declaration as per Annexure I for migrant applicants)\nRation Card issued by the State from which application is being made / other State Govt. docume"
+        },
+        {
+          "document": "pm_ujjwala.txt",
+          "keyword": "deprivation",
+          "character_offset": 1169,
+          "excerpt": "State from which application is being made / other State Govt. document certifying family composition ((Self Declaration as per Annexure I for migrant applicants)\nAadhaar copy of Applicant and adult family members appearing in document at Sl. 4\nBank Account details (Passbook copy/Cancelled cheque)\nDeprivation Declaration\nApplicants may apply to any distributor of her choice either by submitting application at the distributor or by submitting a request through\nOnline Portal\n.\nOnline Application\nClick here to apply\nClick here to apply\nClick here to apply\nFormats required to apply for new connection\nKYC form\nUnified PAHAL (DBTL) Joining Form\nDeclaration for new connection"
+        },
+        {
+          "document": "pm_ujjwala.txt",
+          "keyword": "poor household",
+          "character_offset": 488,
+          "excerpt": "re\nto apply for New PMUY Connection\nEligibility criteria to avail connection under PMUY Connection\nThe applicant must be a woman who has attained 18 years of age.\nThere should be no other LPG connection from any Oil Marketing Company (OMC) within the same household.\nThe adult woman must belong to a poor household based on submission of a deprivation declaration (as per prescribed format).\nDocuments required\nKnow Your Customer (KYC) application form.\nProof of Identity (Aadhaar copy of Applicant)\nProof of Address (only in case Address in Aadhaar is different from currently residing address) (Self Declaration as per Annexure I for migrant applicants)\nRation Card issued by the State from which application is"
+        },
+        {
+          "document": "pm_ujjwala_faq.txt",
+          "keyword": "deprivation",
+          "character_offset": 328,
+          "excerpt": "jjwala Yojana 2.0\nHome\nAbout PMUY\nApply for New PMUY connection\nPAHAL\nInformation Corner\nGallery\nFAQs\nContact Us\nE-KYC\nSafety Pledge\nFREQUENTLY ASKED QUESTIONS ON UJJWALA Scheme\nQ1\nWho is the eligible beneficiary under the PMUY scheme?\nAns :-\nAdult woman from poor household Based on submission of a Deprivation declaration (as per standard format).\nTo be eligible for a PMUY connection, the household must not have an existing LPG connection registered in the name of any family member listed in the family composition document.\nQ2\nWhat is the criterion to ascertain a Poor household under PMUY Scheme?\nAns :-\nThe deprivation declaration submitted by the applicant is the basic criteria to consider it as an el"
+        },
+        {
+          "document": "pm_ujjwala_faq.txt",
+          "keyword": "deprivation",
+          "character_offset": 643,
+          "excerpt": "laration (as per standard format).\nTo be eligible for a PMUY connection, the household must not have an existing LPG connection registered in the name of any family member listed in the family composition document.\nQ2\nWhat is the criterion to ascertain a Poor household under PMUY Scheme?\nAns :-\nThe deprivation declaration submitted by the applicant is the basic criteria to consider it as an eligible Poor household under the scheme.\nQ3\nWhat are the benefits in PMUY?\nAns :-\nA PMUY beneficiary receives Security deposit free LPG Connection with no installation charges which covers:\n14.2 Kg LPG Cylinder/5 Kg LPG Cylinder(s)\nDomestic Pressure Regulator\n1.2 m Surakhsa Hose pipe\nDGCC booklet\nFree first refill("
+        },
+        {
+          "document": "pm_ujjwala_faq.txt",
+          "keyword": "deprivation",
+          "character_offset": 3678,
+          "excerpt": "beneficiary in lieu of ration card.\nIf the states where Ration card does not define the family composition or Ration card is not available, any other document issued by Central/State Govt. certifying family composition of the identified household in which applicant's name appears, to be submitted.\nDeprivation declaration in support of Poor household duly signed by applicant as per standard format.\nFor Migrant applicants- Self declaration as per standard format for PoA and family composition.\nQ7\nCan I opt for a 5 Kg connection under the scheme?\nAns :-\nApplicant can choose between 14.2 kg single bottle cylinder, 5 kg Single bottle Cylinder or 5 Kg Double bottle cylinder connection.\nQ8\nWhat document can"
+        },
+        {
+          "document": "pm_ujjwala_faq.txt",
+          "keyword": "deprivation",
+          "character_offset": 6904,
+          "excerpt": "requirement of caste certificate.\nQ19\nCan the earlier submitted applications be considered under the scheme?\nAns :-\nYes. Applications will be considered under the scheme only if the applicant meets the eligibility criteria and submits the required documents (Revised Application/KYC form along with Deprivation declaration and other supporting documents) as per the latest guidelines.\nQ20\nThe KYCs were seeded in 2024 or earlier and at that time, one member of the family was minor but has become major now. Does this member need to be added in KYC for connection under the scheme?\nAns :-\nYes. The member is required to be declared in the KYC and will be required to submit their Aadhaar as well along with oth"
+        },
+        {
+          "document": "pm_ujjwala_faq.txt",
+          "keyword": "deprivation",
+          "character_offset": 7378,
+          "excerpt": "as minor but has become major now. Does this member need to be added in KYC for connection under the scheme?\nAns :-\nYes. The member is required to be declared in the KYC and will be required to submit their Aadhaar as well along with other required documents (Revised Application/KYC form along with deprivation declaration and other supporting documents).\nQ21\nThe KYCs were seeded in 2024 or earlier and now the Ration Card number of the beneficiary has changed. How will this consumer be enrolled under the scheme?\nAns :-\nYes. Aadhaar of all adult family members as per revised document to be produced by the applicant along with other required documents (Revised Application/KYC form along with deprivation d"
+        },
+        {
+          "document": "pm_ujjwala_faq.txt",
+          "keyword": "deprivation",
+          "character_offset": 7776,
+          "excerpt": "er and now the Ration Card number of the beneficiary has changed. How will this consumer be enrolled under the scheme?\nAns :-\nYes. Aadhaar of all adult family members as per revised document to be produced by the applicant along with other required documents (Revised Application/KYC form along with deprivation declaration and other supporting documents)\nQ22\nThe KYCs were seeded in 2024 or earlier and the Bank account or mobile number of the beneficiary seeded earlier has changed (due to merger or other issue). How will the same be updated?\nAns :-\nYes, it can be changed. Applicant is required to produce revised document/details along with other required documents (Revised Application/KYC form along with"
+        },
+        {
+          "document": "pm_ujjwala_faq.txt",
+          "keyword": "deprivation",
+          "character_offset": 8188,
+          "excerpt": "account or mobile number of the beneficiary seeded earlier has changed (due to merger or other issue). How will the same be updated?\nAns :-\nYes, it can be changed. Applicant is required to produce revised document/details along with other required documents (Revised Application/KYC form along with deprivation declaration and other supporting documents)\nQ23\nMy family has a PMUY connection at home in the name of my mother-in-law and she moves with me and my family to the city where we work. Can a new PMUY connection be taken in the name of my mother – in -law?\nAns :-\nNo. Since the applicant (Mother-in-law) is already having a connection, another connection cannot be released in her name, but the connect"
+        },
+        {
+          "document": "pm_ujjwala_faq.txt",
+          "keyword": "poor household",
+          "character_offset": 288,
+          "excerpt": "PMUY : Home\nPradhan Mantri Ujjwala Yojana 2.0\nHome\nAbout PMUY\nApply for New PMUY connection\nPAHAL\nInformation Corner\nGallery\nFAQs\nContact Us\nE-KYC\nSafety Pledge\nFREQUENTLY ASKED QUESTIONS ON UJJWALA Scheme\nQ1\nWho is the eligible beneficiary under the PMUY scheme?\nAns :-\nAdult woman from poor household Based on submission of a Deprivation declaration (as per standard format).\nTo be eligible for a PMUY connection, the household must not have an existing LPG connection registered in the name of any family member listed in the family composition document.\nQ2\nWhat is the criterion to ascertain a Poor household under PMUY Scheme?\nAns :-\nThe deprivation declaration submitted by the applicant is the b"
+        },
+        {
+          "document": "pm_ujjwala_faq.txt",
+          "keyword": "poor household",
+          "character_offset": 598,
+          "excerpt": "hold Based on submission of a Deprivation declaration (as per standard format).\nTo be eligible for a PMUY connection, the household must not have an existing LPG connection registered in the name of any family member listed in the family composition document.\nQ2\nWhat is the criterion to ascertain a Poor household under PMUY Scheme?\nAns :-\nThe deprivation declaration submitted by the applicant is the basic criteria to consider it as an eligible Poor household under the scheme.\nQ3\nWhat are the benefits in PMUY?\nAns :-\nA PMUY beneficiary receives Security deposit free LPG Connection with no installation charges which covers:\n14.2 Kg LPG Cylinder/5 Kg LPG Cylinder(s)\nDomestic Pressure Regulator\n1.2 m Surakhsa"
+        },
+        {
+          "document": "pm_ujjwala_faq.txt",
+          "keyword": "poor household",
+          "character_offset": 746,
+          "excerpt": "existing LPG connection registered in the name of any family member listed in the family composition document.\nQ2\nWhat is the criterion to ascertain a Poor household under PMUY Scheme?\nAns :-\nThe deprivation declaration submitted by the applicant is the basic criteria to consider it as an eligible Poor household under the scheme.\nQ3\nWhat are the benefits in PMUY?\nAns :-\nA PMUY beneficiary receives Security deposit free LPG Connection with no installation charges which covers:\n14.2 Kg LPG Cylinder/5 Kg LPG Cylinder(s)\nDomestic Pressure Regulator\n1.2 m Surakhsa Hose pipe\nDGCC booklet\nFree first refill(s)\nFree two burner stove\nA PMUY beneficiary does not need to pay any amount to the distributor for any of"
+        }
+      ]
+    }
+  },
+  "PM-VISHWAKARMA": {
+    "V01": {
+      "status": "REVIEW_REQUIRED",
+      "candidate_matches": 3,
+      "evidence": [
+        {
+          "document": "pm_vishwakarma.txt",
+          "keyword": "18 years",
+          "character_offset": 71287,
+          "excerpt": "r craftsperson working with hands and tools \nand engaged in one of the family-based traditional trades \nspecified in Para 2.3, in the unorganized or informal \nsector, on self-employment basis, shall be eligible for \nregistration under PM Vishwakarma.\n(i)\nThe minimum age of the beneficiary should be 18 years \non the date of registration.\n(ii)\nThe beneficiary should be engaged in the trades \nconcerned on the date of registration and should not have \navailed loans under similar credit-based schemes of \nCentral Government or State Government for \nself-employment/ business development, e.g. PMEGP, \nPM SVANidhi, MUDRA, in the past 5 years. However, \nthe beneficiaries of MUDRA and SVANidhi who have \nfully"
+        },
+        {
+          "document": "pm_vishwakarma.txt",
+          "keyword": "minimum age",
+          "character_offset": 71246,
+          "excerpt": "PAGE 27]\n25\n4.   Eligibility\nAn artisan or craftsperson working with hands and tools \nand engaged in one of the family-based traditional trades \nspecified in Para 2.3, in the unorganized or informal \nsector, on self-employment basis, shall be eligible for \nregistration under PM Vishwakarma.\n(i)\nThe minimum age of the beneficiary should be 18 years \non the date of registration.\n(ii)\nThe beneficiary should be engaged in the trades \nconcerned on the date of registration and should not have \navailed loans under similar credit-based schemes of \nCentral Government or State Government for \nself-employment/ business development, e.g. PMEGP, \nPM SVANidhi, MUDRA, in the past 5 years. However, \nthe beneficiaries"
+        },
+        {
+          "document": "pm_vishwakarma_overview.txt",
+          "keyword": "18 years",
+          "character_offset": 4819,
+          "excerpt": "e fairs, exhibitions, branding and e-commerce platforms such as GeM, advertising and publicity. It encourages artisans to adopt formal business practices and reach wider markets.\nEligibility, Registration and Formalisation\nEligible Applicants\nPM Vishwakarma is open to artisans and craftspeople aged\n18 years or above\nwho work with their hands and tools in one of the\n18 notified family-based traditional trades\n. They should be working in the\nunorganised sector on a self-employment basis\n.\nApplicants should not have availed loans under similar credit-based government schemes for self-employment or business development during the previous five years.\nRegistration and benefits are restricted to\none membe"
+        }
+      ]
+    },
+    "V02": {
+      "status": "REVIEW_REQUIRED",
+      "candidate_matches": 4,
+      "evidence": [
+        {
+          "document": "pm_vishwakarma.txt",
+          "keyword": "traditional trade",
+          "character_offset": 47317,
+          "excerpt": "han Mantri Shram Yogi \nMaan-dhan Yojana. It is expected that many beneficiaries of  \nPM Vishwakarma will avail such benefits.\n2.2.6   The implementation framework of the Scheme will be \nparticipatory in nature and will involve coordination at multiple \nlevels.\n2.3  Coverage of  Trades\nThe following traditional trades will be initially covered under  \nPM Vishwakarma for providing benefits to the artisans and \ncraftspeople engaged in these trades (Table 1).\nbeneficiaries who are currently working as entrepreneurs in \nthe unorganised sector will  be able to scale-up their \noperations, modernize/upgrade their tools and business, and \nenter the formal economy as entrepreneur and contribute \ntowards the larger goa"
+        },
+        {
+          "document": "pm_vishwakarma.txt",
+          "keyword": "traditional trade",
+          "character_offset": 71071,
+          "excerpt": "kages, packaging and logistics support, \netc. Efforts will be made to promote the use of digital \nmarketing for wider reach and publicity of the Scheme \nin remote areas.\nd.\n\n[PAGE 27]\n25\n4.   Eligibility\nAn artisan or craftsperson working with hands and tools \nand engaged in one of the family-based traditional trades \nspecified in Para 2.3, in the unorganized or informal \nsector, on self-employment basis, shall be eligible for \nregistration under PM Vishwakarma.\n(i)\nThe minimum age of the beneficiary should be 18 years \non the date of registration.\n(ii)\nThe beneficiary should be engaged in the trades \nconcerned on the date of registration and should not have \navailed loans under similar credit-based schemes"
+        },
+        {
+          "document": "pm_vishwakarma_overview.txt",
+          "keyword": "traditional trade",
+          "character_offset": 2389,
+          "excerpt": "g respect, capability and prosperity for traditional artisans and craftspeople.\nThe scheme also seeks to strengthen and nurture the Guru-Shishya parampara or family-based practice of traditional skills.\nThe Central Sector Scheme has an outlay of ₹13,000 crore for FY2023-24 to FY2027-28, covering 18 traditional trades.\nThe scheme seeks to improve the quality and reach of artisans’ products and services and facilitate their integration with domestic and global supply chain.\nAs the scheme approaches 3 years on 17 September 2026, its registration target of 30 lakh beneficiaries has already been achieved\n.\nScheme Framework and Key Components\nPM Vishwakarma brings multiple forms of support within one framework. It"
+        },
+        {
+          "document": "pm_vishwakarma_overview.txt",
+          "keyword": "traditional trade",
+          "character_offset": 4912,
+          "excerpt": "y. It encourages artisans to adopt formal business practices and reach wider markets.\nEligibility, Registration and Formalisation\nEligible Applicants\nPM Vishwakarma is open to artisans and craftspeople aged\n18 years or above\nwho work with their hands and tools in one of the\n18 notified family-based traditional trades\n. They should be working in the\nunorganised sector on a self-employment basis\n.\nApplicants should not have availed loans under similar credit-based government schemes for self-employment or business development during the previous five years.\nRegistration and benefits are restricted to\none member of a family\n, comprising the husband, wife and unmarried children.\nA person in government service an"
+        }
+      ]
+    },
+    "V03": {
+      "status": "REVIEW_REQUIRED",
+      "candidate_matches": 15,
+      "evidence": [
+        {
+          "document": "pm_vishwakarma.txt",
+          "keyword": "self-employment",
+          "character_offset": 59116,
+          "excerpt": "e Basic Training will be \nenrolled for Advanced Training of 15 days/ 120 hours \nor more at designated Training Centres.\n3.2.2.2    Advanced Training will aim at deepening \nentrepreneurial knowledge so that the Vishwakarmas \nmay feel confident enough to develop into an enterprise \n\n[PAGE 20]\n18\nfrom self-employment. Advanced Training will \npromote deeper understanding of latest technologies, \ndesign elements, and enabling value chain linkages \nwith identified anchor industry partners. The subjects \nof basic training requiring more attention will also be \ntaken up. Video manuals on toolkits will be provided to \nthe beneficiaries. The beneficiary will be made aware of \nthe second loan tranche upto Rs. 2 Lakh"
+        },
+        {
+          "document": "pm_vishwakarma.txt",
+          "keyword": "self-employment",
+          "character_offset": 71157,
+          "excerpt": "of digital \nmarketing for wider reach and publicity of the Scheme \nin remote areas.\nd.\n\n[PAGE 27]\n25\n4.   Eligibility\nAn artisan or craftsperson working with hands and tools \nand engaged in one of the family-based traditional trades \nspecified in Para 2.3, in the unorganized or informal \nsector, on self-employment basis, shall be eligible for \nregistration under PM Vishwakarma.\n(i)\nThe minimum age of the beneficiary should be 18 years \non the date of registration.\n(ii)\nThe beneficiary should be engaged in the trades \nconcerned on the date of registration and should not have \navailed loans under similar credit-based schemes of \nCentral Government or State Government for \nself-employment/ business developmen"
+        },
+        {
+          "document": "pm_vishwakarma.txt",
+          "keyword": "self-employment",
+          "character_offset": 71536,
+          "excerpt": ".\n(i)\nThe minimum age of the beneficiary should be 18 years \non the date of registration.\n(ii)\nThe beneficiary should be engaged in the trades \nconcerned on the date of registration and should not have \navailed loans under similar credit-based schemes of \nCentral Government or State Government for \nself-employment/ business development, e.g. PMEGP, \nPM SVANidhi, MUDRA, in the past 5 years. However, \nthe beneficiaries of MUDRA and SVANidhi who have \nfully repaid their loan, will be eligible under PM \nVishwakarma. This period of 5 years will be calculated \nfrom the date of sanction of the loan.\n(iii)\nThe registration and benefits under the Scheme shall be \nrestricted to one member of the family. For availing"
+        },
+        {
+          "document": "pm_vishwakarma.txt",
+          "keyword": "self-employment",
+          "character_offset": 81346,
+          "excerpt": "inistrator of \nthe Urban Local Body. The Head of Panchayat can use \nservices of Gram Sevak/Panchayat Secretary in \nscreening and verifying the details provided by the \nbeneficiaries. The Head of Gram Panchayat will also \nascertain that the beneficiary has been traditionally \nengaged in the trade on self-employment basis. The \nverification shall include screening of family details \nmentioned by the beneficiary to ensure that only one \neligible person is covered from a family. The same \nshall be applicable for the Executive Head in ULB. \nThe details collected by VLEs will be certified by the \nHead of Gram Panchayat in the villages or the \nExecutive Head of ULBs.\n\n[PAGE 33]\n31\nTo ensure that eligible benefici"
+        },
+        {
+          "document": "pm_vishwakarma.txt",
+          "keyword": "unorganised",
+          "character_offset": 42807,
+          "excerpt": "gid00023/gid00006/gid00021/gid00001\n\n[PAGE 9]\n07\n1.   Introduction\n1.1    A significant section of the workforce of the Indian \neconomy consists of artisans and craftspeople who work with \ntheir hands and tools, are usually self-employed and are \ngenerally considered to be a part of the informal or unorganised \nsector of the economy. These traditional artisans and \ncraftspeople are referred to as ‘Vishwakarmas’ and are engaged \nin occupations like Blacksmiths, Goldsmiths, Potters, \nCarpenters, Sculptors, etc. These skills or occupations are \npassed from generation-to-generation following a guru-shishya \nmodel of traditional training, both within the families and other \ninformal groups of artisans and c"
+        },
+        {
+          "document": "pm_vishwakarma.txt",
+          "keyword": "unorganised",
+          "character_offset": 47542,
+          "excerpt": "e coordination at multiple \nlevels.\n2.3  Coverage of  Trades\nThe following traditional trades will be initially covered under  \nPM Vishwakarma for providing benefits to the artisans and \ncraftspeople engaged in these trades (Table 1).\nbeneficiaries who are currently working as entrepreneurs in \nthe unorganised sector will  be able to scale-up their \noperations, modernize/upgrade their tools and business, and \nenter the formal economy as entrepreneur and contribute \ntowards the larger goal of nation building.\n09\n\n[PAGE 12]\nBoat Maker Self-employed artisans and \ncraftspeople who work with their \nhands and tools to make, assemble, \nalter and/or repair wooden boats in \nthe unorganized sector.\n3.\n4.\nArmoure"
+        },
+        {
+          "document": "pm_vishwakarma.txt",
+          "keyword": "unorganised",
+          "character_offset": 48751,
+          "excerpt": "ammering, etc. \nto create products in the \nunorganized sector.\nBlacksmith\n(Lohar)\nSNo. Trade\nCarpenter\n(Suthar/\nBadhai)\n1. Self-employed artisans and \ncraftspeople who work with their \nhands and tools to make/assemble \nwooden products or alter/repair \nwooden fixtures, mostly engaged in \ntraditional/unorganised sector. \nWood Based\nDescription\nTable 1:\nTrades initially covered under PM Vishwakarma and \ntheir Description \n10\n\n[PAGE 13]\nSculptor\n(Moortikar, \nStone Carver),\nStone Breaker\nSelf-employed artisans and \ncraftspeople also known as Shilpis \nor Moortikars who work with their \nhands and tools to carve, break or \nshape stones into \nthree-dimensional artworks in the \nunorganized sector.\n8.\nGold/ Silve"
+        },
+        {
+          "document": "pm_vishwakarma.txt",
+          "keyword": "unorganised",
+          "character_offset": 50151,
+          "excerpt": ", bending, \nhammering, etc. to create hammer \nand tools in the unorganized \nsector.\n5. Hammer and\nTool Kit Maker\nSelf-employed artisans and \ncraftspeople found in small roadside \nstalls or travelling in streets who use \nhands and traditional tools like \ncutter, hammer, needle, threads, etc. \nin the unorganised sector to \nassemble, install and repair locks.\n6. Locksmith\n11\n\n[PAGE 14]\nBasket/ Mat/\nBroom Maker/\nCoir Weaver \nBasket Makers are self-employed \nartisans and craftspeople who \nweave pliable materials in order to \nmake different types of baskets in \nthe unorganised sector.\nMasons are artisans and \ncraftspeople who work with their \nhands and tools to perform works \nsuch as constructing structure"
+        },
+        {
+          "document": "pm_vishwakarma.txt",
+          "keyword": "unorganised",
+          "character_offset": 50417,
+          "excerpt": "er, needle, threads, etc. \nin the unorganised sector to \nassemble, install and repair locks.\n6. Locksmith\n11\n\n[PAGE 14]\nBasket/ Mat/\nBroom Maker/\nCoir Weaver \nBasket Makers are self-employed \nartisans and craftspeople who \nweave pliable materials in order to \nmake different types of baskets in \nthe unorganised sector.\nMasons are artisans and \ncraftspeople who work with their \nhands and tools to perform works \nsuch as constructing structure \nusing brick/block, plastering, \ncement, water proofing work, etc. \nin the unorganized sector. These \nartisans are also known as \nRajmistri.\nMat Makers/Coir Weavers are \nself-employed artisans and \ncraftspeople who weave coir and \nbamboo materials to make items \nsuch"
+        },
+        {
+          "document": "pm_vishwakarma.txt",
+          "keyword": "unorganised",
+          "character_offset": 52612,
+          "excerpt": "r \ncelebratory purposes.\n16. Washerman\n(Dhobi)\nSelf-employed artisans and \ncraftspeople who work with their \nhands and provide services such as \nwashing and ironing of clothes to \npeople. They primarily use manual \nwashing techniques, local soaps, \nwooden stick ‘thapi’ and \ncoal-based irons in the \nunorganised sector.\n13\n\n[PAGE 16]\nSelf-employed artisans and \ncraftspeople who work with their \nhands using sewing machine, \nscissors, buttons, fabrics, threads, \nneedles, etc. to stitch and alter \nvarious dresses/garments in the \nunorganized sector.\n17. Ta i lor\n(Darzi)\nSelf-employed artisans and \ncraftspeople who work with hands \nin unorganised sector to craft \nfishing nets using various \nmaterials like ro"
+        },
+        {
+          "document": "pm_vishwakarma_overview.txt",
+          "keyword": "self-employment",
+          "character_offset": 4987,
+          "excerpt": "r markets.\nEligibility, Registration and Formalisation\nEligible Applicants\nPM Vishwakarma is open to artisans and craftspeople aged\n18 years or above\nwho work with their hands and tools in one of the\n18 notified family-based traditional trades\n. They should be working in the\nunorganised sector on a self-employment basis\n.\nApplicants should not have availed loans under similar credit-based government schemes for self-employment or business development during the previous five years.\nRegistration and benefits are restricted to\none member of a family\n, comprising the husband, wife and unmarried children.\nA person in government service and their family members is not eligible.\nBeneficiaries of MUDRA and PM SVA"
+        },
+        {
+          "document": "pm_vishwakarma_overview.txt",
+          "keyword": "self-employment",
+          "character_offset": 5102,
+          "excerpt": "raftspeople aged\n18 years or above\nwho work with their hands and tools in one of the\n18 notified family-based traditional trades\n. They should be working in the\nunorganised sector on a self-employment basis\n.\nApplicants should not have availed loans under similar credit-based government schemes for self-employment or business development during the previous five years.\nRegistration and benefits are restricted to\none member of a family\n, comprising the husband, wife and unmarried children.\nA person in government service and their family members is not eligible.\nBeneficiaries of MUDRA and PM SVANidhi who have fully repaid their loans are eligible under PM Vishwakarma\n.\nSelf-Employed Worker & Unorganised Sect"
+        },
+        {
+          "document": "pm_vishwakarma_overview.txt",
+          "keyword": "unorganised",
+          "character_offset": 4963,
+          "excerpt": "practices and reach wider markets.\nEligibility, Registration and Formalisation\nEligible Applicants\nPM Vishwakarma is open to artisans and craftspeople aged\n18 years or above\nwho work with their hands and tools in one of the\n18 notified family-based traditional trades\n. They should be working in the\nunorganised sector on a self-employment basis\n.\nApplicants should not have availed loans under similar credit-based government schemes for self-employment or business development during the previous five years.\nRegistration and benefits are restricted to\none member of a family\n, comprising the husband, wife and unmarried children.\nA person in government service and their family members is not eligible.\nBenef"
+        },
+        {
+          "document": "pm_vishwakarma_overview.txt",
+          "keyword": "unorganised",
+          "character_offset": 5501,
+          "excerpt": "re restricted to\none member of a family\n, comprising the husband, wife and unmarried children.\nA person in government service and their family members is not eligible.\nBeneficiaries of MUDRA and PM SVANidhi who have fully repaid their loans are eligible under PM Vishwakarma\n.\nSelf-Employed Worker & Unorganised Sector?\nA self-employed worker is one who is not employed by an employer but works independently in an occupation. The unorganised sector broadly covers informal enterprises and workers outside the organised sector.\nTrades Covered under PM Vishwakarma\nCarpenter\nBoat Maker\nArmourer\nMetalsmith\nHammer and Tool Kit Maker\nLocksmith\nGoldsmith\nPotter\nSculptor, Stone Breaker\nCobbler / Shoesmith / Footwea"
+        },
+        {
+          "document": "pm_vishwakarma_overview.txt",
+          "keyword": "unorganised",
+          "character_offset": 5632,
+          "excerpt": "heir family members is not eligible.\nBeneficiaries of MUDRA and PM SVANidhi who have fully repaid their loans are eligible under PM Vishwakarma\n.\nSelf-Employed Worker & Unorganised Sector?\nA self-employed worker is one who is not employed by an employer but works independently in an occupation. The unorganised sector broadly covers informal enterprises and workers outside the organised sector.\nTrades Covered under PM Vishwakarma\nCarpenter\nBoat Maker\nArmourer\nMetalsmith\nHammer and Tool Kit Maker\nLocksmith\nGoldsmith\nPotter\nSculptor, Stone Breaker\nCobbler / Shoesmith / Footwear Artisan\nMason\nBasket / Mat / Broom Maker / Coir Weaver\nDoll & Toy Maker\nBarber\nGarland Maker\nWasherman\nTailor\nFishing Net Maker\nR"
+        }
+      ]
+    },
+    "V04": {
+      "status": "REVIEW_REQUIRED",
+      "candidate_matches": 19,
+      "evidence": [
+        {
+          "document": "pm_vishwakarma.txt",
+          "keyword": "one member",
+          "character_offset": 71913,
+          "excerpt": "e past 5 years. However, \nthe beneficiaries of MUDRA and SVANidhi who have \nfully repaid their loan, will be eligible under PM \nVishwakarma. This period of 5 years will be calculated \nfrom the date of sanction of the loan.\n(iii)\nThe registration and benefits under the Scheme shall be \nrestricted to one member of the family. For availing \nbenefits under the Scheme, a ‘family’ is defined as \nconsisting of the husband, wife and unmarried children.\n(iv)\nA person in government service and his/her family \nmembers shall not be eligible under the Scheme.\n(v)\n\n[PAGE 28]\n26\n/gid00021/gid00035/gid00045/gid00042/gid00048/gid00034/gid00035/gid00001 /gid00017/gid00014/gid00001 /gid00023/gid00036/gid00046/gid00035/g"
+        },
+        {
+          "document": "pm_vishwakarma.txt",
+          "keyword": "family",
+          "character_offset": 71058,
+          "excerpt": "forward linkages, packaging and logistics support, \netc. Efforts will be made to promote the use of digital \nmarketing for wider reach and publicity of the Scheme \nin remote areas.\nd.\n\n[PAGE 27]\n25\n4.   Eligibility\nAn artisan or craftsperson working with hands and tools \nand engaged in one of the family-based traditional trades \nspecified in Para 2.3, in the unorganized or informal \nsector, on self-employment basis, shall be eligible for \nregistration under PM Vishwakarma.\n(i)\nThe minimum age of the beneficiary should be 18 years \non the date of registration.\n(ii)\nThe beneficiary should be engaged in the trades \nconcerned on the date of registration and should not have \navailed loans under simil"
+        },
+        {
+          "document": "pm_vishwakarma.txt",
+          "keyword": "family",
+          "character_offset": 71931,
+          "excerpt": "wever, \nthe beneficiaries of MUDRA and SVANidhi who have \nfully repaid their loan, will be eligible under PM \nVishwakarma. This period of 5 years will be calculated \nfrom the date of sanction of the loan.\n(iii)\nThe registration and benefits under the Scheme shall be \nrestricted to one member of the family. For availing \nbenefits under the Scheme, a ‘family’ is defined as \nconsisting of the husband, wife and unmarried children.\n(iv)\nA person in government service and his/her family \nmembers shall not be eligible under the Scheme.\n(v)\n\n[PAGE 28]\n26\n/gid00021/gid00035/gid00045/gid00042/gid00048/gid00034/gid00035/gid00001 /gid00017/gid00014/gid00001 /gid00023/gid00036/gid00046/gid00035/gid00050/gid000"
+        },
+        {
+          "document": "pm_vishwakarma.txt",
+          "keyword": "family",
+          "character_offset": 71983,
+          "excerpt": "have \nfully repaid their loan, will be eligible under PM \nVishwakarma. This period of 5 years will be calculated \nfrom the date of sanction of the loan.\n(iii)\nThe registration and benefits under the Scheme shall be \nrestricted to one member of the family. For availing \nbenefits under the Scheme, a ‘family’ is defined as \nconsisting of the husband, wife and unmarried children.\n(iv)\nA person in government service and his/her family \nmembers shall not be eligible under the Scheme.\n(v)\n\n[PAGE 28]\n26\n/gid00021/gid00035/gid00045/gid00042/gid00048/gid00034/gid00035/gid00001 /gid00017/gid00014/gid00001 /gid00023/gid00036/gid00046/gid00035/gid00050/gid00028/gid00038/gid00028/gid00045/gid00040/gid00028/gid0"
+        },
+        {
+          "document": "pm_vishwakarma.txt",
+          "keyword": "family",
+          "character_offset": 72110,
+          "excerpt": "of sanction of the loan.\n(iii)\nThe registration and benefits under the Scheme shall be \nrestricted to one member of the family. For availing \nbenefits under the Scheme, a ‘family’ is defined as \nconsisting of the husband, wife and unmarried children.\n(iv)\nA person in government service and his/her family \nmembers shall not be eligible under the Scheme.\n(v)\n\n[PAGE 28]\n26\n/gid00021/gid00035/gid00045/gid00042/gid00048/gid00034/gid00035/gid00001 /gid00017/gid00014/gid00001 /gid00023/gid00036/gid00046/gid00035/gid00050/gid00028/gid00038/gid00028/gid00045/gid00040/gid00028/gid00164/gid00001 /gid00047/gid00035/gid00032/gid00001 /gid00004/gid00032/gid00041/gid00047/gid00045/gid00028/gid00039/gid00001 /gi"
+        },
+        {
+          "document": "pm_vishwakarma.txt",
+          "keyword": "family",
+          "character_offset": 76723,
+          "excerpt": "vided by the beneficiary:\nDocuments or information: The beneficiary needs \nto produce documents like Aadhaar, mobile \nnumber, bank details, ration card for the \nregistration. \n(i)\n\n[PAGE 30]\n28\nIn case of a beneficiary not having a ration card, \nhe/she is required to produce Aadhaar numbers \nof all family members. (Para 4 (iv) of the \nguidelines on Eligibility may be referred to for \ndefinition of family).\na.\nb.\nAdditional documents or information: The \nbeneficiary may be required to provide additional \ndocuments or information as may be prescribed.\n(ii)\n5.1.5  There shall be no fee or charge for enrolment under \nPM Vishwakarma. The entire cost of enrolment through \nCSC, registration and issue of"
+        },
+        {
+          "document": "pm_vishwakarma.txt",
+          "keyword": "family",
+          "character_offset": 76824,
+          "excerpt": "Aadhaar, mobile \nnumber, bank details, ration card for the \nregistration. \n(i)\n\n[PAGE 30]\n28\nIn case of a beneficiary not having a ration card, \nhe/she is required to produce Aadhaar numbers \nof all family members. (Para 4 (iv) of the \nguidelines on Eligibility may be referred to for \ndefinition of family).\na.\nb.\nAdditional documents or information: The \nbeneficiary may be required to provide additional \ndocuments or information as may be prescribed.\n(ii)\n5.1.5  There shall be no fee or charge for enrolment under \nPM Vishwakarma. The entire cost of enrolment through \nCSC, registration and issue of certificate/ID card under \nthe Scheme shall be borne by the Government.\n5.1.6   Steps for Registratio"
+        },
+        {
+          "document": "pm_vishwakarma.txt",
+          "keyword": "family",
+          "character_offset": 81414,
+          "excerpt": "services of Gram Sevak/Panchayat Secretary in \nscreening and verifying the details provided by the \nbeneficiaries. The Head of Gram Panchayat will also \nascertain that the beneficiary has been traditionally \nengaged in the trade on self-employment basis. The \nverification shall include screening of family details \nmentioned by the beneficiary to ensure that only one \neligible person is covered from a family. The same \nshall be applicable for the Executive Head in ULB. \nThe details collected by VLEs will be certified by the \nHead of Gram Panchayat in the villages or the \nExecutive Head of ULBs.\n\n[PAGE 33]\n31\nTo ensure that eligible beneficiaries in the \ntrades covered under PM Vishwakarma are \nregi"
+        },
+        {
+          "document": "pm_vishwakarma.txt",
+          "keyword": "family",
+          "character_offset": 81518,
+          "excerpt": "ficiaries. The Head of Gram Panchayat will also \nascertain that the beneficiary has been traditionally \nengaged in the trade on self-employment basis. The \nverification shall include screening of family details \nmentioned by the beneficiary to ensure that only one \neligible person is covered from a family. The same \nshall be applicable for the Executive Head in ULB. \nThe details collected by VLEs will be certified by the \nHead of Gram Panchayat in the villages or the \nExecutive Head of ULBs.\n\n[PAGE 33]\n31\nTo ensure that eligible beneficiaries in the \ntrades covered under PM Vishwakarma are \nregistered.  \n(c)\nTo take or suggest appropriate remedial \nmeasures, if required, for better or more \neffici"
+        },
+        {
+          "document": "pm_vishwakarma.txt",
+          "keyword": "family",
+          "character_offset": 107628,
+          "excerpt": "s (CSCs) and NIC, Ministry of \nElectronics and Information Technolog y\nIdentification of beneficiaries. (i)\nHandholding and enrolment of the beneficiaries.(ii)\nSpread of awareness about the Scheme.(iii)\nThe support will be provided for the following:\n\n[PAGE 51]\n49\n9.5\nThe Ration Card details of the family of artisans and \ncraftspeople shall be accessed through the database of \nDepartment of Food and Public Distribution for the \nidentification and verification of families under the \nScheme. Appropriate support for enlisting and operating \ncredible supply channels/agencies for modern toolkits \nunder the Scheme and market outlets to Vishwakarmas, \nwill be facilitated by Department of Consumer Affairs"
+        },
+        {
+          "document": "pm_vishwakarma_overview.txt",
+          "keyword": "one member",
+          "character_offset": 5218,
+          "excerpt": "ional trades\n. They should be working in the\nunorganised sector on a self-employment basis\n.\nApplicants should not have availed loans under similar credit-based government schemes for self-employment or business development during the previous five years.\nRegistration and benefits are restricted to\none member of a family\n, comprising the husband, wife and unmarried children.\nA person in government service and their family members is not eligible.\nBeneficiaries of MUDRA and PM SVANidhi who have fully repaid their loans are eligible under PM Vishwakarma\n.\nSelf-Employed Worker & Unorganised Sector?\nA self-employed worker is one who is not employed by an employer but works independently in an occupation."
+        },
+        {
+          "document": "pm_vishwakarma_overview.txt",
+          "keyword": "family",
+          "character_offset": 1561,
+          "excerpt": "ges. Beneficiaries are also being onboarded on the Udyam Assist Platform and connected with wider market channels, including GeM, e-commerce platforms, trade fairs and exhibitions. The scheme is built around Samman, Samarthya and Samriddhi and also seeks to strengthen the Guru-Shishya parampara and family-based practice of traditional skills.\nSupporting Traditional Artisans and Craftspeople\nIndia’s traditional artisans and craftspeople form an important part of the country’s local economy and cultural heritage. Many of these occupations depend on manual skills, family-based knowledge and small-scale enterprise.\nPM Vishwakarma was launched on 17 September 2023 to provide end-to-end support to such"
+        },
+        {
+          "document": "pm_vishwakarma_overview.txt",
+          "keyword": "family",
+          "character_offset": 1829,
+          "excerpt": "the Guru-Shishya parampara and family-based practice of traditional skills.\nSupporting Traditional Artisans and Craftspeople\nIndia’s traditional artisans and craftspeople form an important part of the country’s local economy and cultural heritage. Many of these occupations depend on manual skills, family-based knowledge and small-scale enterprise.\nPM Vishwakarma was launched on 17 September 2023 to provide end-to-end support to such artisans and craftspeople\n.\nPM Vishwakarma is built around the three pillars of Samman, Samarthya and Samriddhi, reflecting respect, capability and prosperity for traditional artisans and craftspeople.\nThe scheme also seeks to strengthen and nurture the Guru-Shishya p"
+        },
+        {
+          "document": "pm_vishwakarma_overview.txt",
+          "keyword": "family",
+          "character_offset": 2247,
+          "excerpt": "end support to such artisans and craftspeople\n.\nPM Vishwakarma is built around the three pillars of Samman, Samarthya and Samriddhi, reflecting respect, capability and prosperity for traditional artisans and craftspeople.\nThe scheme also seeks to strengthen and nurture the Guru-Shishya parampara or family-based practice of traditional skills.\nThe Central Sector Scheme has an outlay of ₹13,000 crore for FY2023-24 to FY2027-28, covering 18 traditional trades.\nThe scheme seeks to improve the quality and reach of artisans’ products and services and facilitate their integration with domestic and global supply chain.\nAs the scheme approaches 3 years on 17 September 2026, its registration target of 30 la"
+        },
+        {
+          "document": "pm_vishwakarma_overview.txt",
+          "keyword": "family",
+          "character_offset": 4899,
+          "excerpt": "and publicity. It encourages artisans to adopt formal business practices and reach wider markets.\nEligibility, Registration and Formalisation\nEligible Applicants\nPM Vishwakarma is open to artisans and craftspeople aged\n18 years or above\nwho work with their hands and tools in one of the\n18 notified family-based traditional trades\n. They should be working in the\nunorganised sector on a self-employment basis\n.\nApplicants should not have availed loans under similar credit-based government schemes for self-employment or business development during the previous five years.\nRegistration and benefits are restricted to\none member of a family\n, comprising the husband, wife and unmarried children.\nA person"
+        },
+        {
+          "document": "pm_vishwakarma_overview.txt",
+          "keyword": "family",
+          "character_offset": 5234,
+          "excerpt": "hey should be working in the\nunorganised sector on a self-employment basis\n.\nApplicants should not have availed loans under similar credit-based government schemes for self-employment or business development during the previous five years.\nRegistration and benefits are restricted to\none member of a family\n, comprising the husband, wife and unmarried children.\nA person in government service and their family members is not eligible.\nBeneficiaries of MUDRA and PM SVANidhi who have fully repaid their loans are eligible under PM Vishwakarma\n.\nSelf-Employed Worker & Unorganised Sector?\nA self-employed worker is one who is not employed by an employer but works independently in an occupation. The unorgani"
+        },
+        {
+          "document": "pm_vishwakarma_overview.txt",
+          "keyword": "family",
+          "character_offset": 5337,
+          "excerpt": "availed loans under similar credit-based government schemes for self-employment or business development during the previous five years.\nRegistration and benefits are restricted to\none member of a family\n, comprising the husband, wife and unmarried children.\nA person in government service and their family members is not eligible.\nBeneficiaries of MUDRA and PM SVANidhi who have fully repaid their loans are eligible under PM Vishwakarma\n.\nSelf-Employed Worker & Unorganised Sector?\nA self-employed worker is one who is not employed by an employer but works independently in an occupation. The unorganised sector broadly covers informal enterprises and workers outside the organised sector.\nTrades Covered"
+        },
+        {
+          "document": "pm_vishwakarma_overview.txt",
+          "keyword": "family",
+          "character_offset": 10134,
+          "excerpt": "hwakarma and availed a ₹1 lakh collateral-free loan. She used the loan to purchase raw material and expand her enterprise. Her monthly income increased by around 40% to nearly ₹15,000.\nMr. Darshan Lal, a woodcarver from Chamoli, Uttarakhand, has been practicing the craft for over three decades. His family tradition is associated with artisans involved in the construction of the Badrinath temple. Under PM Vishwakarma, he received skill training, a toolkit and access to affordable credit. In 2026, he also participated in the PM Vishwakarma Haat in Delhi, his first exhibition in the national capital, providing him an opportunity to showcase his products to a wider market.\nConcurrent Evaluation by IIM"
+        },
+        {
+          "document": "pm_vishwakarma_overview.txt",
+          "keyword": "family",
+          "character_offset": 11230,
+          "excerpt": "he finding indicates that skill upgradation was associated with tangible economic gains for a large share of the surveyed beneficiaries.\nSustaining Traditional Skills and Livelihoods\nPM Vishwakarma places traditional occupations within a national framework of support\nwhile retaining their local and family-based character. The scheme also seeks to strengthen the continuity of traditional skills and the Guru-Shishya tradition associated with many of these occupations. By supporting artisans and craftspeople across different stages of their work,\nit aims to create livelihood opportunities while helping traditional knowledge and skills remain relevant in a changing economic environment.\nReferences:\nMi"
+        }
+      ]
+    },
+    "V05": {
+      "status": "REVIEW_REQUIRED",
+      "candidate_matches": 2,
+      "evidence": [
+        {
+          "document": "pm_vishwakarma.txt",
+          "keyword": "government service",
+          "character_offset": 72079,
+          "excerpt": "ll be calculated \nfrom the date of sanction of the loan.\n(iii)\nThe registration and benefits under the Scheme shall be \nrestricted to one member of the family. For availing \nbenefits under the Scheme, a ‘family’ is defined as \nconsisting of the husband, wife and unmarried children.\n(iv)\nA person in government service and his/her family \nmembers shall not be eligible under the Scheme.\n(v)\n\n[PAGE 28]\n26\n/gid00021/gid00035/gid00045/gid00042/gid00048/gid00034/gid00035/gid00001 /gid00017/gid00014/gid00001 /gid00023/gid00036/gid00046/gid00035/gid00050/gid00028/gid00038/gid00028/gid00045/gid00040/gid00028/gid00164/gid00001 /gid00047/gid00035/gid00032/gid00001 /gid00004/gid00032/gid00041/gid00047/gid00045/gid00028/gi"
+        },
+        {
+          "document": "pm_vishwakarma_overview.txt",
+          "keyword": "government service",
+          "character_offset": 5308,
+          "excerpt": ".\nApplicants should not have availed loans under similar credit-based government schemes for self-employment or business development during the previous five years.\nRegistration and benefits are restricted to\none member of a family\n, comprising the husband, wife and unmarried children.\nA person in government service and their family members is not eligible.\nBeneficiaries of MUDRA and PM SVANidhi who have fully repaid their loans are eligible under PM Vishwakarma\n.\nSelf-Employed Worker & Unorganised Sector?\nA self-employed worker is one who is not employed by an employer but works independently in an occupation. The unorganised sector broadly covers informal enterprises and workers outside the organised secto"
+        }
+      ]
+    },
+    "V06": {
+      "status": "REVIEW_REQUIRED",
+      "candidate_matches": 13,
+      "evidence": [
+        {
+          "document": "pm_vishwakarma.txt",
+          "keyword": "mudra",
+          "character_offset": 71601,
+          "excerpt": "he date of registration.\n(ii)\nThe beneficiary should be engaged in the trades \nconcerned on the date of registration and should not have \navailed loans under similar credit-based schemes of \nCentral Government or State Government for \nself-employment/ business development, e.g. PMEGP, \nPM SVANidhi, MUDRA, in the past 5 years. However, \nthe beneficiaries of MUDRA and SVANidhi who have \nfully repaid their loan, will be eligible under PM \nVishwakarma. This period of 5 years will be calculated \nfrom the date of sanction of the loan.\n(iii)\nThe registration and benefits under the Scheme shall be \nrestricted to one member of the family. For availing \nbenefits under the Scheme, a ‘family’ is defined as"
+        },
+        {
+          "document": "pm_vishwakarma.txt",
+          "keyword": "mudra",
+          "character_offset": 71660,
+          "excerpt": "aged in the trades \nconcerned on the date of registration and should not have \navailed loans under similar credit-based schemes of \nCentral Government or State Government for \nself-employment/ business development, e.g. PMEGP, \nPM SVANidhi, MUDRA, in the past 5 years. However, \nthe beneficiaries of MUDRA and SVANidhi who have \nfully repaid their loan, will be eligible under PM \nVishwakarma. This period of 5 years will be calculated \nfrom the date of sanction of the loan.\n(iii)\nThe registration and benefits under the Scheme shall be \nrestricted to one member of the family. For availing \nbenefits under the Scheme, a ‘family’ is defined as \nconsisting of the husband, wife and unmarried children.\n(iv"
+        },
+        {
+          "document": "pm_vishwakarma.txt",
+          "keyword": "svanidhi",
+          "character_offset": 71591,
+          "excerpt": "ears \non the date of registration.\n(ii)\nThe beneficiary should be engaged in the trades \nconcerned on the date of registration and should not have \navailed loans under similar credit-based schemes of \nCentral Government or State Government for \nself-employment/ business development, e.g. PMEGP, \nPM SVANidhi, MUDRA, in the past 5 years. However, \nthe beneficiaries of MUDRA and SVANidhi who have \nfully repaid their loan, will be eligible under PM \nVishwakarma. This period of 5 years will be calculated \nfrom the date of sanction of the loan.\n(iii)\nThe registration and benefits under the Scheme shall be \nrestricted to one member of the family. For availing \nbenefits under the Scheme, a ‘family’ is defin"
+        },
+        {
+          "document": "pm_vishwakarma.txt",
+          "keyword": "svanidhi",
+          "character_offset": 71670,
+          "excerpt": "e trades \nconcerned on the date of registration and should not have \navailed loans under similar credit-based schemes of \nCentral Government or State Government for \nself-employment/ business development, e.g. PMEGP, \nPM SVANidhi, MUDRA, in the past 5 years. However, \nthe beneficiaries of MUDRA and SVANidhi who have \nfully repaid their loan, will be eligible under PM \nVishwakarma. This period of 5 years will be calculated \nfrom the date of sanction of the loan.\n(iii)\nThe registration and benefits under the Scheme shall be \nrestricted to one member of the family. For availing \nbenefits under the Scheme, a ‘family’ is defined as \nconsisting of the husband, wife and unmarried children.\n(iv)\nA person in"
+        },
+        {
+          "document": "pm_vishwakarma.txt",
+          "keyword": "svanidhi",
+          "character_offset": 89852,
+          "excerpt": "aving access to QR code and \nno UPI ID, they will be provided QR Codes and UPI ID \nfree of cost through Digital Payment Aggregators (DPA) \ne.g. Paytm, BharatPe, PhonePe, etc. DPAs will be suitably \nincentivized through PIDF Scheme of RBI or through \nMoMSME as per incentives being provided under PM \nSVANidhi or as decided by MoMSME\n(ii)\nEfforts will be made to integrate with different platforms \nof recognized Digital Payments Platforms, including \nNPCI (for BHIM), Unified Payments Interface (UPI), \nRuPay Debit Cards, developed by National Payments \nCorporation of India (NPCI), BHIM Aadhaar Pay, Bharat \nBill Payment System etc.\n(iii)\nThe UPI IDs will be shared with NPCI and digital \ntransaction partne"
+        },
+        {
+          "document": "pm_vishwakarma.txt",
+          "keyword": "repaid",
+          "character_offset": 63900,
+          "excerpt": "0,000/- and second \nloan tranche upto Rs 2,00,000/-. \nThe second loan tranche will be available to \nbeneficiaries who have availed the 1st tranche and \nmaintained a standard loan account and have adopted \ndigital transactions in their business or have \nundergone Advanced Training. They should have \nrepaid the first loan tranche before availing the \nsecond tranche.\n(iv)\nThe disbursal of credit under the Scheme will be \nlinked with attainment of specific milestone of \ntraining. The beneficiary will be eligible for first loan \ntranche on completion of 5-7 days Basis Training \nproviding by MSDE.\n(iii)\nThe loan is required to be repaid in monthly \ninstallments; the term of repayment is as indicated in"
+        },
+        {
+          "document": "pm_vishwakarma.txt",
+          "keyword": "repaid",
+          "character_offset": 64232,
+          "excerpt": "fore availing the \nsecond tranche.\n(iv)\nThe disbursal of credit under the Scheme will be \nlinked with attainment of specific milestone of \ntraining. The beneficiary will be eligible for first loan \ntranche on completion of 5-7 days Basis Training \nproviding by MSDE.\n(iii)\nThe loan is required to be repaid in monthly \ninstallments; the term of repayment is as indicated in \nTable 2:\n(v)\nTable 2: Tranches, Amount of Loan and Tenure of Repayment\n\n[PAGE 23]\n21\nA Graded Guarantee Cover for all loans sanctioned by \nthe Lending Institutions will be covered by the Credit \nGuarantee Fund Trust for Micro and Small Enterprises \n(CGTMSE), which will be operated on a portfolio basis.\nThe portfolio will be creat"
+        },
+        {
+          "document": "pm_vishwakarma.txt",
+          "keyword": "repaid",
+          "character_offset": 71695,
+          "excerpt": "e date of registration and should not have \navailed loans under similar credit-based schemes of \nCentral Government or State Government for \nself-employment/ business development, e.g. PMEGP, \nPM SVANidhi, MUDRA, in the past 5 years. However, \nthe beneficiaries of MUDRA and SVANidhi who have \nfully repaid their loan, will be eligible under PM \nVishwakarma. This period of 5 years will be calculated \nfrom the date of sanction of the loan.\n(iii)\nThe registration and benefits under the Scheme shall be \nrestricted to one member of the family. For availing \nbenefits under the Scheme, a ‘family’ is defined as \nconsisting of the husband, wife and unmarried children.\n(iv)\nA person in government service and"
+        },
+        {
+          "document": "pm_vishwakarma.txt",
+          "keyword": "repaid",
+          "character_offset": 87401,
+          "excerpt": "o skilled \nbeneficiaries who have availed the first tranche \nloan and maintained standard loan account and \nhave adopted digital transactions in their \nbusiness or have taken Advanced Training.\n(vii)\nThe beneficiary will be eligible for the second \ntranche loan when the first tranche loan is fully \nrepaid. Further, the second loan will not be \ngranted before six months of the disbursement of \nfirst tranche loan.\n(viii)\n\n[PAGE 38]\n36\nThe beneficiaries will be charged interest at a fixed \nrate of 5%. The interest subvention upto 8% shall be \npassed upfront to the banks by MoMSME.\n(i)\nThe Credit Oversight Committee headed by \nSecretary, DFS may revise the subvention cap of 8% \nkeeping in view the pre"
+        },
+        {
+          "document": "pm_vishwakarma_overview.txt",
+          "keyword": "mudra",
+          "character_offset": 5386,
+          "excerpt": "ent schemes for self-employment or business development during the previous five years.\nRegistration and benefits are restricted to\none member of a family\n, comprising the husband, wife and unmarried children.\nA person in government service and their family members is not eligible.\nBeneficiaries of MUDRA and PM SVANidhi who have fully repaid their loans are eligible under PM Vishwakarma\n.\nSelf-Employed Worker & Unorganised Sector?\nA self-employed worker is one who is not employed by an employer but works independently in an occupation. The unorganised sector broadly covers informal enterprises and workers outside the organised sector.\nTrades Covered under PM Vishwakarma\nCarpenter\nBoat Maker\nArmou"
+        },
+        {
+          "document": "pm_vishwakarma_overview.txt",
+          "keyword": "svanidhi",
+          "character_offset": 5399,
+          "excerpt": "or self-employment or business development during the previous five years.\nRegistration and benefits are restricted to\none member of a family\n, comprising the husband, wife and unmarried children.\nA person in government service and their family members is not eligible.\nBeneficiaries of MUDRA and PM SVANidhi who have fully repaid their loans are eligible under PM Vishwakarma\n.\nSelf-Employed Worker & Unorganised Sector?\nA self-employed worker is one who is not employed by an employer but works independently in an occupation. The unorganised sector broadly covers informal enterprises and workers outside the organised sector.\nTrades Covered under PM Vishwakarma\nCarpenter\nBoat Maker\nArmourer\nMetalsmith\nH"
+        },
+        {
+          "document": "pm_vishwakarma_overview.txt",
+          "keyword": "five years",
+          "character_offset": 5162,
+          "excerpt": "and tools in one of the\n18 notified family-based traditional trades\n. They should be working in the\nunorganised sector on a self-employment basis\n.\nApplicants should not have availed loans under similar credit-based government schemes for self-employment or business development during the previous five years.\nRegistration and benefits are restricted to\none member of a family\n, comprising the husband, wife and unmarried children.\nA person in government service and their family members is not eligible.\nBeneficiaries of MUDRA and PM SVANidhi who have fully repaid their loans are eligible under PM Vishwakarma\n.\nSelf-Employed Worker & Unorganised Sector?\nA self-employed worker is one who is not employed b"
+        },
+        {
+          "document": "pm_vishwakarma_overview.txt",
+          "keyword": "repaid",
+          "character_offset": 5423,
+          "excerpt": "siness development during the previous five years.\nRegistration and benefits are restricted to\none member of a family\n, comprising the husband, wife and unmarried children.\nA person in government service and their family members is not eligible.\nBeneficiaries of MUDRA and PM SVANidhi who have fully repaid their loans are eligible under PM Vishwakarma\n.\nSelf-Employed Worker & Unorganised Sector?\nA self-employed worker is one who is not employed by an employer but works independently in an occupation. The unorganised sector broadly covers informal enterprises and workers outside the organised sector.\nTrades Covered under PM Vishwakarma\nCarpenter\nBoat Maker\nArmourer\nMetalsmith\nHammer and Tool Kit Mak"
+        }
+      ]
+    },
+    "V07": {
+      "status": "REVIEW_REQUIRED",
+      "candidate_matches": 0,
+      "evidence": []
+    }
+  }
+}

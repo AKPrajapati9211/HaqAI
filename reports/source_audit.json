@@ -1,0 +1,85 @@
+{
+  "audited_at": "2026-12-18T16:33:01.115805+00:00",
+  "expected_sources": 7,
+  "present_sources": 7,
+  "manifest_tracked_sources": 3,
+  "sources": [
+    {
+      "file": "pm_kisan.pdf",
+      "status": "PRESENT",
+      "size_bytes": 824649,
+      "sha256": "ae82cac83f61a5fa5049387a7c13e00c6d55cef0e9163deb5497dc86c86d697f",
+      "source_url": null,
+      "retrieved_at": null,
+      "manifest_tracked": false,
+      "checksum_matches_manifest": null,
+      "provenance_verified": false
+    },
+    {
+      "file": "pm_kisan_faq.pdf",
+      "status": "PRESENT",
+      "size_bytes": 3721080,
+      "sha256": "95d4e2892b4b351e599bf903f8c6f89b20d4b74831eb8f1a0e61a2a66771ff86",
+      "source_url": null,
+      "retrieved_at": null,
+      "manifest_tracked": false,
+      "checksum_matches_manifest": null,
+      "provenance_verified": false
+    },
+    {
+      "file": "pm_kisan_notice.html",
+      "status": "PRESENT",
+      "size_bytes": 2295427,
+      "sha256": "8877657f3c4e60597e5d7a9f9411c1e92c8dfb6d3bceea24892e26d21a8a0476",
+      "source_url": null,
+      "retrieved_at": null,
+      "manifest_tracked": false,
+      "checksum_matches_manifest": null,
+      "provenance_verified": false
+    },
+    {
+      "file": "pm_ujjwala.html",
+      "status": "PRESENT",
+      "size_bytes": 10285,
+      "sha256": "b600bf485d54f9c3e2d31e1b6b3d7333de7ba8671b741a3630e9d161cfa7d451",
+      "source_url": "https://pmuy.gov.in/ujjwala2.html",
+      "retrieved_at": "2026-12-18T15:33:26.679283+00:00",
+      "manifest_tracked": true,
+      "checksum_matches_manifest": true,
+      "provenance_verified": false
+    },
+    {
+      "file": "pm_ujjwala_faq.html",
+      "status": "PRESENT",
+      "size_bytes": 71987,
+      "sha256": "9306514438d2c607275b402053010242f9cd8b51cbba7186c9e2f3852e7e18b9",
+      "source_url": "https://pmuy.gov.in/faq.html",
+      "retrieved_at": "2026-12-18T15:33:28.420054+00:00",
+      "manifest_tracked": true,
+      "checksum_matches_manifest": true,
+      "provenance_verified": false
+    },
+    {
+      "file": "pm_vishwakarma.pdf",
+      "status": "PRESENT",
+      "size_bytes": 21449357,
+      "sha256": "086af1fbcb798c584d15c9cccc765d78e2271e5eeb6b53893d3fd9b7bd843208",
+      "source_url": null,
+      "retrieved_at": null,
+      "manifest_tracked": false,
+      "checksum_matches_manifest": null,
+      "provenance_verified": false
+    },
+    {
+      "file": "pm_vishwakarma_overview.html",
+      "status": "PRESENT",
+      "size_bytes": 222272,
+      "sha256": "1c88f70f3d4c531abbc7724e72ebaf5a9a608b978167b00f920c515ef0f3c349",
+      "source_url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=159998&lang=8&reg=20",
+      "retrieved_at": "2026-12-18T15:33:31.699400+00:00",
+      "manifest_tracked": true,
+      "checksum_matches_manifest": true,
+      "provenance_verified": false
+    }
+  ]
+}

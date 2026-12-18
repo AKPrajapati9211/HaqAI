@@ -1,0 +1,25 @@
+{
+  "train": {
+    "examples": 1500,
+    "status_counts": {
+      "INSUFFICIENT_INFORMATION": 450,
+      "ELIGIBLE": 450,
+      "NOT_ELIGIBLE": 450,
+      "OUT_OF_SCOPE": 150
+    },
+    "distinct_rule_profiles": 182,
+    "profiles_shared_with_previous_splits": 0
+  },
+  "validation": {
+    "examples": 150,
+    "status_counts": {
+      "ELIGIBLE": 45,
+      "NOT_ELIGIBLE": 45,
+      "INSUFFICIENT_INFORMATION": 45,
+      "OUT_OF_SCOPE": 15
+    },
+    "distinct_rule_profiles": 30,
+    "profiles_shared_with_previous_splits": 19
+  },
+  "limitations": "Surface variants share rule profiles. Not an independent benchmark. Policy accuracy and language quality require human review."
+}

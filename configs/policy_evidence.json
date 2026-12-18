@@ -1,0 +1,248 @@
+{
+  "version": "1.0",
+  "verification_status": "PARTIAL",
+  "schemes": {
+    "PM-KISAN": {
+      "documents": [
+        "pm_kisan.txt",
+        "pm_kisan_faq.txt",
+        "pm_kisan_notice.txt"
+      ],
+      "rules": {
+        "K01": {
+          "status": "VERIFIED",
+          "section": "Section 3",
+          "condition": "Family owns recorded cultivable land",
+          "notes": "Family includes husband, wife and minor children.",
+          "source_document": "pm_kisan.txt",
+          "verification_scope": "Supplied document excerpts",
+          "current_policy_confirmed": false
+        },
+        "K02": {
+          "status": "VERIFIED",
+          "section": "Section 4.1(a)",
+          "condition": "Institutional landholders are excluded.",
+          "source_document": "pm_kisan.txt",
+          "verification_scope": "Supplied document excerpts",
+          "current_policy_confirmed": false
+        },
+        "K03": {
+          "status": "VERIFIED",
+          "section": "Section 4.1(b)(i-ii)",
+          "condition": "Specified political and constitutional officeholders are excluded.",
+          "source_document": "pm_kisan.txt",
+          "verification_scope": "Supplied document excerpts",
+          "current_policy_confirmed": false
+        },
+        "K04": {
+          "status": "VERIFIED",
+          "section": "Section 4.1(b)(iii)",
+          "condition": "Specified serving or retired government employees are excluded.",
+          "exceptions": [
+            "Multi Tasking Staff",
+            "Class IV employees",
+            "Group D employees"
+          ],
+          "source_document": "pm_kisan.txt",
+          "verification_scope": "Supplied document excerpts",
+          "current_policy_confirmed": false
+        },
+        "K05": {
+          "status": "VERIFIED",
+          "section": "Section 4.1(b)(iv)",
+          "condition": "Applicable monthly pension is INR 10000 or more.",
+          "threshold_inr": 10000,
+          "exceptions": [
+            "Multi Tasking Staff",
+            "Class IV employees",
+            "Group D employees"
+          ],
+          "source_document": "pm_kisan.txt",
+          "verification_scope": "Supplied document excerpts",
+          "current_policy_confirmed": false
+        },
+        "K06": {
+          "status": "VERIFIED",
+          "section": "Section 4.1(b)(v)",
+          "condition": "Family member paid income tax in the last assessment year.",
+          "source_document": "pm_kisan.txt",
+          "verification_scope": "Supplied document excerpts",
+          "current_policy_confirmed": false
+        },
+        "K07": {
+          "status": "VERIFIED",
+          "section": "Section 4.1(b)(vi)",
+          "condition": "Covered professional registered with a professional body and actively practising.",
+          "source_document": "pm_kisan.txt",
+          "verification_scope": "Supplied document excerpts",
+          "current_policy_confirmed": false
+        },
+        "K08": {
+          "status": "VERIFIED",
+          "section": "Section 4.1(c)",
+          "condition": "NRI exclusion for new beneficiaries.",
+          "notes": "Do not generalize this to all residency situations.",
+          "source_document": "pm_kisan.txt",
+          "verification_scope": "Supplied document excerpts",
+          "current_policy_confirmed": false,
+          "implementation_scope": "NRI restriction for new beneficiaries only. Existing NRI cases remain unresolved."
+        },
+        "K09": {
+          "status": "PENDING",
+          "section": "Land succession and implementation provisions",
+          "condition": "Applicable verification requirements.",
+          "notes": "Treat as a provisional assessment safeguard, not a universal statutory exclusion.",
+          "source_document": "pm_kisan.txt",
+          "verification_scope": "Supplied document excerpts",
+          "current_policy_confirmed": false,
+          "active": true,
+          "classification": "assessment_readiness_safeguard",
+          "statutory_exclusion": false
+        }
+      }
+    },
+    "PM-UJJWALA": {
+      "documents": [
+        "pm_ujjwala.txt",
+        "pm_ujjwala_faq.txt"
+      ],
+      "rules": {
+        "U01": {
+          "status": "VERIFIED",
+          "condition": "Applicant must be a woman.",
+          "notes": "Evaluate the intended applicant, not necessarily the person asking.",
+          "source_document": "pm_ujjwala.txt",
+          "source_url": "https://pmuy.gov.in/ujjwala2.html",
+          "section": "Eligibility criteria",
+          "verification_scope": "Supplied document excerpts",
+          "current_policy_confirmed": false
+        },
+        "U02": {
+          "status": "VERIFIED",
+          "condition": "Applicant must have attained 18 years.",
+          "minimum_age": 18,
+          "inclusive": true,
+          "source_document": "pm_ujjwala.txt",
+          "source_url": "https://pmuy.gov.in/ujjwala2.html",
+          "section": "Eligibility criteria",
+          "verification_scope": "Supplied document excerpts",
+          "current_policy_confirmed": false
+        },
+        "U03": {
+          "status": "VERIFIED",
+          "condition": "No existing LPG connection from any OMC within the same household.",
+          "scope": "household",
+          "notes": "Do not restrict the check to connections registered in the applicant's name.",
+          "source_document": "pm_ujjwala.txt",
+          "source_url": "https://pmuy.gov.in/ujjwala2.html",
+          "section": "Eligibility criteria",
+          "verification_scope": "Supplied document excerpts",
+          "current_policy_confirmed": false
+        },
+        "U04": {
+          "status": "VERIFIED",
+          "condition": "Applicant belongs to a poor household under the prescribed deprivation declaration.",
+          "notes": "Do not invent income thresholds or infer deprivation eligibility from income alone.",
+          "detailed_deprivation_criteria_verified": false,
+          "source_document": "pm_ujjwala.txt",
+          "source_url": "https://pmuy.gov.in/ujjwala2.html",
+          "section": "Eligibility criteria",
+          "verification_scope": "Supplied document excerpts",
+          "current_policy_confirmed": false
+        }
+      },
+      "required_documents": [
+        {
+          "name": "KYC application form",
+          "requirement": "required"
+        },
+        {
+          "name": "Applicant Aadhaar copy",
+          "requirement": "required"
+        },
+        {
+          "name": "Proof of current address",
+          "requirement": "conditional",
+          "condition": "Current address differs from Aadhaar address."
+        },
+        {
+          "name": "Ration card or government family composition document",
+          "requirement": "required_with_alternatives"
+        },
+        {
+          "name": "Annexure I migrant self-declaration",
+          "requirement": "conditional",
+          "condition": "Applicable migrant applicant."
+        },
+        {
+          "name": "Aadhaar copies of relevant adult family members",
+          "requirement": "required_as_applicable"
+        },
+        {
+          "name": "Bank passbook copy or cancelled cheque",
+          "requirement": "required"
+        },
+        {
+          "name": "Deprivation declaration",
+          "requirement": "required"
+        }
+      ],
+      "document_evidence": {
+        "source_document": "pm_ujjwala.txt",
+        "source_url": "https://pmuy.gov.in/ujjwala2.html",
+        "section": "Documents required"
+      },
+      "privacy_policy": "Inform users about required documents. Never collect sensitive identifiers or copies."
+    },
+    "PM-VISHWAKARMA": {
+      "documents": [
+        "pm_vishwakarma.txt",
+        "pm_vishwakarma_overview.txt"
+      ],
+      "rules": {
+        "V01": {
+          "status": "PENDING"
+        },
+        "V02": {
+          "status": "PENDING",
+          "trade_list_verified": true,
+          "trade_count": 18,
+          "source_section": "Section 2.3, Table 1",
+          "pdf_pages": [
+            12,
+            13,
+            14,
+            15,
+            16
+          ],
+          "notes": "Trade list may be modified by the competent government authority."
+        },
+        "V03": {
+          "status": "PENDING"
+        },
+        "V04": {
+          "status": "PENDING"
+        },
+        "V05": {
+          "status": "PENDING"
+        },
+        "V06": {
+          "status": "PENDING"
+        },
+        "V07": {
+          "status": "UNSUPPORTED",
+          "active": false,
+          "notes": "No supporting citizenship provision found in supplied excerpts or targeted text search. This does not establish that no such requirement exists elsewhere."
+        }
+      }
+    }
+  },
+  "policy_limitations": [
+    "Current government policy not independently confirmed.",
+    "Detailed Ujjwala deprivation criteria not reviewed.",
+    "PM-KISAN verification scope remains provisional.",
+    "Existing NRI beneficiary treatment unresolved.",
+    "Exact five-year loan boundary requires clarification.",
+    "V07 disabled pending supporting evidence."
+  ]
+}
