@@ -1,0 +1,13 @@
+{
+  "original_examples": 432,
+  "adapted_examples": 1100,
+  "review_candidates": 97,
+  "quarantined": 606,
+  "approved_replacements": 97,
+  "rejected": {
+    "invalid_schema_or_prompt": 395,
+    "changed_fields": 2
+  },
+  "final_examples": 432,
+  "sha256": "c8b31669a4a0d517e46296f8877030b391578cbc060a66589500b739bfb54ac5"
+}

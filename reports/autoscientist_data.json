@@ -1,0 +1,11 @@
+{
+  "examples": 432,
+  "status_counts": {
+    "NOT_ELIGIBLE": 195,
+    "ELIGIBLE": 18,
+    "INSUFFICIENT_INFORMATION": 216,
+    "OUT_OF_SCOPE": 3
+  },
+  "file": "data\\processed\\autoscientist_train.jsonl",
+  "sha256": "182d53b8760ba8b815f307760f2b662d7e0d021c4297008d947705598835fe4e"
+}

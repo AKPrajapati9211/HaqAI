@@ -1,0 +1,121 @@
+{
+  "total_rows": 1100,
+  "audit_counts": {
+    "markdown_wrapped": 969,
+    "invalid_rows": 395,
+    "valid_schema": 705,
+    "unmatched_questions": 606,
+    "requires_semantic_review": 606,
+    "missing_original_completion": 606,
+    "possible_kisan_policy_drift": 34,
+    "matched_original_questions": 99,
+    "original_fields_preserved": 97,
+    "label_changed": 2,
+    "duplicate_questions": 2
+  },
+  "expansion_sources": {
+    "similar": 1000,
+    "None": 100
+  },
+  "status_counts": {
+    "INSUFFICIENT_INFORMATION": 485,
+    "NOT_ELIGIBLE": 162,
+    "ELIGIBLE": 55,
+    "OUT_OF_SCOPE": 3
+  },
+  "scheme_counts": {
+    "PM-VISHWAKARMA": 201,
+    "PM-KISAN": 229,
+    "PM-UJJWALA": 273,
+    "OUT_OF_SCOPE": 2
+  },
+  "language_counts": {
+    "english": 640,
+    "hinglish": 33,
+    "hindi": 32
+  },
+  "schema_validity_rate": 0.6409090909090909,
+  "error_samples": [
+    {
+      "row": 1,
+      "error": "1 validation error for EligibilityResponse\nscheme\n  Input should be 'PM-KISAN', 'PM-UJJWALA' or 'PM-VISHWAKARMA' [type=literal_error, input_value='PM-KISAN, PM-VISHWAKARMA', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error"
+    },
+    {
+      "row": 4,
+      "error": "1 validation error for EligibilityResponse\nscheme\n  Input should be 'PM-KISAN', 'PM-UJJWALA' or 'PM-VISHWAKARMA' [type=literal_error, input_value=['PM-KISAN', 'PM-UJJWALA'], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error"
+    },
+    {
+      "row": 7,
+      "error": "1 validation error for EligibilityResponse\nscheme\n  Input should be 'PM-KISAN', 'PM-UJJWALA' or 'PM-VISHWAKARMA' [type=literal_error, input_value='PM-KISAN, PM-UJJWALA', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error"
+    },
+    {
+      "row": 8,
+      "error": "1 validation error for EligibilityResponse\nscheme\n  Input should be 'PM-KISAN', 'PM-UJJWALA' or 'PM-VISHWAKARMA' [type=literal_error, input_value='PM-KISAN, PM-UJJWALA', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error"
+    },
+    {
+      "row": 13,
+      "error": "1 validation error for EligibilityResponse\nscheme\n  Input should be 'PM-KISAN', 'PM-UJJWALA' or 'PM-VISHWAKARMA' [type=literal_error, input_value='PM-KISAN, PM-UJJWALA', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error"
+    },
+    {
+      "row": 15,
+      "error": "1 validation error for EligibilityResponse\nscheme\n  Input should be 'PM-KISAN', 'PM-UJJWALA' or 'PM-VISHWAKARMA' [type=literal_error, input_value='PM-KISAN, PM-UJJWALA', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error"
+    },
+    {
+      "row": 16,
+      "error": "1 validation error for EligibilityResponse\nscheme\n  Input should be 'PM-KISAN', 'PM-UJJWALA' or 'PM-VISHWAKARMA' [type=literal_error, input_value='PM-KISAN, PM-UJJWALA', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error"
+    },
+    {
+      "row": 18,
+      "error": "1 validation error for EligibilityResponse\nscheme\n  Input should be 'PM-KISAN', 'PM-UJJWALA' or 'PM-VISHWAKARMA' [type=literal_error, input_value='PM-UJJWALA, PM-KISAN', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error"
+    },
+    {
+      "row": 22,
+      "error": "1 validation error for EligibilityResponse\nscheme\n  Input should be 'PM-KISAN', 'PM-UJJWALA' or 'PM-VISHWAKARMA' [type=literal_error, input_value='PM-KISAN, PM-UJJWALA', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error"
+    },
+    {
+      "row": 24,
+      "error": "Expecting ':' delimiter: line 1 column 560 (char 559)"
+    },
+    {
+      "row": 28,
+      "error": "1 validation error for EligibilityResponse\nscheme\n  Input should be 'PM-KISAN', 'PM-UJJWALA' or 'PM-VISHWAKARMA' [type=literal_error, input_value='PM-KISAN, PM-UJJWALA, PM-VISHWAKARMA', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error"
+    },
+    {
+      "row": 29,
+      "error": "1 validation error for EligibilityResponse\nscheme\n  Input should be 'PM-KISAN', 'PM-UJJWALA' or 'PM-VISHWAKARMA' [type=literal_error, input_value='PM-KISAN & PM-UJJWALA', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error"
+    },
+    {
+      "row": 31,
+      "error": "1 validation error for EligibilityResponse\nscheme\n  Input should be 'PM-KISAN', 'PM-UJJWALA' or 'PM-VISHWAKARMA' [type=literal_error, input_value='PM-KISAN, PM-UJJWALA', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error"
+    },
+    {
+      "row": 32,
+      "error": "1 validation error for EligibilityResponse\nscheme\n  Input should be 'PM-KISAN', 'PM-UJJWALA' or 'PM-VISHWAKARMA' [type=literal_error, input_value='PM-KISAN, PM-UJJWALA', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error"
+    },
+    {
+      "row": 33,
+      "error": "1 validation error for EligibilityResponse\n  Input should be a valid dictionary or instance of EligibilityResponse [type=model_type, input_value=[{'scheme': 'PM-KISAN', '... government approval.'}], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.14/v/model_type"
+    },
+    {
+      "row": 35,
+      "error": "3 validation errors for EligibilityResponse\neligibility_status\n  Extra inputs are not permitted [type=extra_forbidden, input_value='NOT_ELIGIBLE', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden\nofficial_source_links\n  Extra inputs are not permitted [type=extra_forbidden, input_value=['https://pmkisan.gov.in'], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden\ndisclaimer\n  Extra inputs are not permitted [type=extra_forbidden, input_value='This evaluation is for i...d verification process.', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/extra_forbidden"
+    },
+    {
+      "row": 39,
+      "error": "1 validation error for EligibilityResponse\nscheme\n  Input should be 'PM-KISAN', 'PM-UJJWALA' or 'PM-VISHWAKARMA' [type=literal_error, input_value=['PM-UJJWALA', 'PM-VISHWAKARMA'], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error"
+    },
+    {
+      "row": 48,
+      "error": "1 validation error for EligibilityResponse\nscheme\n  Input should be 'PM-KISAN', 'PM-UJJWALA' or 'PM-VISHWAKARMA' [type=literal_error, input_value='PM-KISAN, PM-UJJWALA', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error"
+    },
+    {
+      "row": 52,
+      "error": "1 validation error for EligibilityResponse\n  Input should be a valid dictionary or instance of EligibilityResponse [type=model_type, input_value=[{'scheme': 'PM-KISAN', '... government approval.'}], input_type=list]\n    For further information visit https://errors.pydantic.dev/2.14/v/model_type"
+    },
+    {
+      "row": 53,
+      "error": "1 validation error for EligibilityResponse\nscheme\n  Input should be 'PM-KISAN', 'PM-UJJWALA' or 'PM-VISHWAKARMA' [type=literal_error, input_value='PM-KISAN, PM-UJJWALA', input_type=str]\n    For further information visit https://errors.pydantic.dev/2.14/v/literal_error"
+    }
+  ],
+  "semantic_review_complete": false
+}

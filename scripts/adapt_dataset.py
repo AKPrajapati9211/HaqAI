@@ -88,6 +88,8 @@ def main():
         config["expand"] = {
             "similar_rows": args.expand
         }
+    else:
+        config["language_expansion"] = None
 
     print("Dataset:", dataset_id)
     print("Source row limit:", args.max_rows)

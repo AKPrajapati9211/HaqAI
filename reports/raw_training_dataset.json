@@ -1,0 +1,6 @@
+{
+  "dataset_id": "76ebca0d-f326-4e7c-b436-cea36b03f39f",
+  "sha256": "182d53b8760ba8b815f307760f2b662d7e0d021c4297008d947705598835fe4e",
+  "processing_mode": "raw",
+  "model": "Qwen/Qwen3.5-2B"
+}
